@@ -1,0 +1,1766 @@
+[
+  {
+    "name": "su",
+    "nameEN": "water",
+    "category": "nature",
+    "gestaltPerspective": "Duygusal akışkanlığı, yaşam gücünü veya duygusal taşmaları temsil edebilir.",
+    "youAreStatement": "Sen o susun; akışkan, durdurulamaz, bazen boğan, bazen de yıkayıp arındıransın.",
+    "explorationQuestions": [
+      "Bu su olarak ne hissediyorsun?",
+      "Nereye akıyorsun?",
+      "Seni ne durduruyor?"
+    ],
+    "polarities": ["akış vs. durağanlık"],
+    "contactDynamic": "confluence",
+    "integrationHint": "Akışa teslim olarak bedensel direnci bırakmak.",
+    "coOccurringSymbols": ["deniz", "yağmur", "balık"],
+    "emotionalTone": ["endise", "huzur"],
+    "sampleInterpretation": "Belki de sen o durdurulamaz susun; şimdi sadece akışa teslim olmaya ne dersin?"
+  },
+  {
+    "name": "deniz",
+    "nameEN": "sea",
+    "category": "nature",
+    "gestaltPerspective": "Bilinçdışının derinliğini, bastırılmış anıları ve sınırların eridiği o devasa temas alanını temsil edebilir.",
+    "youAreStatement": "Sen o denizsin; yüzeyi sakin ama derinlerinde fırtınalar ve bilinmeyen devasa canlılar saklayansın.",
+    "explorationQuestions": [
+      "Dalgalı mısın yoksa durgun mu?",
+      "Kıyına ne fırlatmak istersin?",
+      "Derinliklerinde ne saklıyorsun?"
+    ],
+    "polarities": ["fırtınalı derinlik vs. sakin yüzey"],
+    "contactDynamic": "confluence",
+    "integrationHint": "Denizin derinliğindeki gücü sahiplenmek, dalgaların yükselip alçalmasına bedensel nefesle eşlik etmek.",
+    "coOccurringSymbols": ["dalga", "fırtına", "gemi"],
+    "emotionalTone": ["endise", "huzur"],
+    "sampleInterpretation": "Sen o sonsuz uzanan denizsin; kıyıya vuran her dalganda uyanık hayatına hangi derin gerçeği fısıldıyorsun?"
+  },
+  {
+    "name": "nehir",
+    "nameEN": "river",
+    "category": "nature",
+    "gestaltPerspective": "Yaşam çizgisinin yönünü, engellenemez zaman akışını ve organismik öz-düzenlemenin doğal seyrini simgeler.",
+    "youAreStatement": "Sen o nehirsin; kendi yolunu arayan, yorulmadan akan, önüne çıkan kayaları aşarak ilerleyensin.",
+    "explorationQuestions": [
+      "Akış hızın nasıl?",
+      "Önündeki o büyük kaya seni durduruyor mu?",
+      "Denizle birleştiğin o son noktada ne hissediyorsun?"
+    ],
+    "polarities": ["coşkulu akış vs. kuruma"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Nehri itmeyi bırakmak, akışın bilgeliğine teslim olarak kontrol saplantısından sıyrılmak.",
+    "coOccurringSymbols": ["köprü", "kaya", "ağaç"],
+    "emotionalTone": ["huzur", "merak"],
+    "sampleInterpretation": "Sen o nehirsin; önüne çıkan hiçbir engel senin o okyanusa ulaşma kararlılığını söndüremez, sadece akmayı sürdür."
+  },
+  {
+    "name": "göl",
+    "nameEN": "lake",
+    "category": "nature",
+    "gestaltPerspective": "İçsel dinginliği, durulmayı veya duyguların biriktirildiği, dışa vurulmadığı o retroflektif durgun suları temsil edebilir.",
+    "youAreStatement": "Sen o gölsün; dışarıya kapalı, kendi içinde bir dünya kurmuş, rüzgarsız ve hareketsiz duransın.",
+    "explorationQuestions": [
+      "Suyun neden bu kadar durgun?",
+      "Altına neyi gömdün?",
+      "Sana bir taş atılsa bu durgunluğun nasıl bozulur?"
+    ],
+    "polarities": ["dinginlik vs. durağanlık"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Gölün altındaki birikmiş tortularla yüzleşmek, suya küçük dalgalanmalar vererek enerjiyi canlandırmak.",
+    "coOccurringSymbols": ["kurbağa", "sazlık", "sis"],
+    "emotionalTone": ["uzuntu", "huzur"],
+    "sampleInterpretation": "Sen o durgun gölsün; yüzeyindeki yansımaların ötesine geçip en dipte sakladığın o eski tortularla buluşmaya hazır mısın?"
+  },
+  {
+    "name": "yağmur",
+    "nameEN": "rain",
+    "category": "nature",
+    "gestaltPerspective": "Ağlayamama engeliyle sıkışmış psişenin nihayet serbest bıraktığı gözyaşlarını ve duygusal deşarjı simgeler.",
+    "youAreStatement": "Sen o yağmursun; gökten süzülen, toprağı yumuşatan, kurak yerleri yeşerten ama bazen de üşütensin.",
+    "explorationQuestions": [
+      "Yeryüzüne düşerken neyi arındırıyorsun?",
+      "Usul usul çiseleyen bir şefkat misin, yoksa sert bir sağanak mı?",
+      "Toprak seni içine çekerken ne hissediyorsun?"
+    ],
+    "polarities": ["arınma/yumuşama vs. kasvet/üşüme"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Yağmur damlalarının bedene temasını hissetmek, tutulan tüm o gözyaşlarının akıp gitmesine izin vermek.",
+    "coOccurringSymbols": ["bulut", "toprak", "şemsiye"],
+    "emotionalTone": ["huzur", "uzuntu"],
+    "sampleInterpretation": "Sen o şifalı yağmursun; uzun süredir içinde biriktirdiğin o bulutları nihayet serbest bırakıp yeryüzüne ağlıyorsun."
+  },
+  {
+    "name": "sel",
+    "nameEN": "flood",
+    "category": "nature",
+    "gestaltPerspective": "Kontrol altında tutulmaya çalışılan öfke veya acının barajları yıkarak benliği istila etmesini simgeler.",
+    "youAreStatement": "Sen o selsin; sınır tanımayan, önüne çıkan tüm o yapay setleri yıkan, çamurlu ve öfkeli güçsün.",
+    "explorationQuestions": [
+      "Bu sel olarak hangi barajları yıktın?",
+      "Sürüklediğin o şeyler senin hangi eski kimlik parçaların?",
+      "Durulduğunda arkanda nasıl bir toprak bırakacaksın?"
+    ],
+    "polarities": ["yıkıcı istila vs. barajların yıkılmasıyla gelen özgürlük"],
+    "contactDynamic": "confluence",
+    "integrationHint": "Selin taşıdığı o devasa öfke enerjisini uyanık hayatta sağlıklı bir sınır çizme aracı olarak dönüştürmek.",
+    "coOccurringSymbols": ["baraj", "çamur", "yıkım"],
+    "emotionalTone": ["endise", "diger"],
+    "sampleInterpretation": "Sen o önüne geçilmez selsin; bunca zaman biriktirdiğin o bastırılmış haykırışı nihayet yeryüzüne fırlatıyorsun."
+  },
+  {
+    "name": "dalga",
+    "nameEN": "wave",
+    "category": "nature",
+    "gestaltPerspective": "Ritmik olarak yükselen ve alçalan dürtüleri, duygusal iniş çıkışları veya temasa geçip sonra geri çekilme ritmini simgeler.",
+    "youAreStatement": "Sen o dalgasın; kıyıya çarpan, geri çekilen, her seferinde gücünü okyanustan tazeleyerek yeniden gelensin.",
+    "explorationQuestions": [
+      "Kıyıya yaklaşırken ne kadar yükseliyorsun?",
+      "Kıyıya çarptığın o ilk saniyede neyle temas kuruyorsun?",
+      "Geri çekilirken ne hissediyorsun?"
+    ],
+    "polarities": ["güçlü temas vs. geri çekilme"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Yaşamdaki iniş çıkışları kabul etmek, dalganın ritmini nefesle birleştirip bedensel olarak esnemek.",
+    "coOccurringSymbols": ["deniz", "kum", "rüzgar"],
+    "emotionalTone": ["merak", "huzur"],
+    "sampleInterpretation": "Sen o ritmik dalgasın; her geri çekilişinde gücünü topluyor ve her kıyıya vuruşunda dünyayla yeniden temas kuruyorsun."
+  },
+  {
+    "name": "buz",
+    "nameEN": "ice",
+    "category": "nature",
+    "gestaltPerspective": "Duyguların tamamen dondurulduğu, acıdan kaçınmak için duyuların kapatıldığı katı temas kesintisini yansıtır.",
+    "youAreStatement": "Sen o buzsun; soğuk, kırılgan, hiçbir hissi içeri sızdırmayan, kendini dondurarak koruyansın.",
+    "explorationQuestions": [
+      "Kendini dondurarak hangi yaralı parçanı korumaya çalışıyorsun?",
+      "Sana dokunan sıcak bir el olsa erimekten mi korkarsın, kırılmaktan mı?",
+      "Bu donmuş beden uyanık hayatında kime karşı hissettiğin soğukluk?"
+    ],
+    "polarities": ["uyuşukluk/katılık vs. erime/savunmasızlık"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Buzu yavaşça eritecek bedensel sıcaklığı (derin nefes, esneme) hissetmek, uyuşukluğu geride bırakmak.",
+    "coOccurringSymbols": ["kar", "donmuş göl", "cam"],
+    "emotionalTone": ["uzuntu", "diger"],
+    "sampleInterpretation": "Sen o aşılmaz görünen buzsun; içindeki o sıcak ateşi nihayet serbest bırakıp erimeye izin vermeye ne dersin?"
+  },
+  {
+    "name": "kar",
+    "nameEN": "snow",
+    "category": "nature",
+    "gestaltPerspective": "Tüm yaraları, çirkinlikleri ve bitmemiş işleri beyaz bir örtüyle kapatarak hissizleştirme çabasını simgeler.",
+    "youAreStatement": "Sen o karsın; sessizce yağan, yeryüzünün tüm pürüzlerini örten, dünyayı sessizliğe boğansın.",
+    "explorationQuestions": [
+      "Altında neyi gizliyorsun ki üstünü bu beyaz örtüyle kapattın?",
+      "Havada süzülürken o hafifliğin bedeninde nereye dokunuyor?",
+      "Kar eridiğinde ortaya çıkacak o gerçekle yüzleşebilir misin?"
+    ],
+    "polarities": ["sessiz saflık vs. soğuk örtü/gerçekleri gizleme"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Karın altındaki gerçeğe bakmak; örtüyü kaldırıp oradaki yaralı ama canlı parçayı kucaklamak.",
+    "coOccurringSymbols": ["kış", "ayak izi", "dağ"],
+    "emotionalTone": ["huzur", "uzuntu"],
+    "sampleInterpretation": "Sen o sessiz karsın; uyanık hayatındaki tüm o gürültüyü örtüyor ama altındaki o canlı gerçeğin nefes almasını engelliyorsun."
+  },
+  {
+    "name": "ateş",
+    "nameEN": "fire",
+    "category": "nature",
+    "gestaltPerspective": "Bastırılmış tutkuyu, yaratıcı enerjiyi, yok edici öfkeyi ya da içsel bir dönüşüm arzusunu yansıtıyor olabilir.",
+    "youAreStatement": "Sen o ateşsin; ısıtan, aydınlatan, temas ettiği her şeyi dönüştüren ama kontrol edilmezse küle çevirensin.",
+    "explorationQuestions": [
+      "Bu ateş olarak bedeninin neresinden parlıyorsun?",
+      "Yakıp yıktığın o şeyler uyanık hayatında artık vazgeçmen gereken hangi yüklerin?",
+      "Çevrene sadece sıcaklık mı veriyorsun, yoksa yaklaşan herkesi yakıyor musun?"
+    ],
+    "polarities": ["yaratıcı ısı/tutku vs. yok edici öfke"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Ateşin enerjisini hissetmek; öfkeyi yakıcı değil, sınırları koruyan sağlıklı bir ısıya (tutkuya) dönüştürmek.",
+    "coOccurringSymbols": ["alev", "odun", "duman"],
+    "emotionalTone": ["merak", "diger"],
+    "sampleInterpretation": "Sen o içten içe yanan ateşsin; artık küllerinden yeniden doğmak için uyanık hayatında neyi yakıp kül etmen gerekiyor?"
+  },
+  {
+    "name": "alev",
+    "nameEN": "flame",
+    "category": "nature",
+    "gestaltPerspective": "Odaklanmış dikkati, titreyen ama sönmeyen yaşam kıvılcımını veya hassas bir duygusal uyanışı simgeler.",
+    "youAreStatement": "Sen o alevsin; küçük, kıvrak, rüzgarda titreyen ama yine de o karanlığı delip geçen ışığın kendisisin.",
+    "explorationQuestions": [
+      "Seni söndürmek isteyen o rüzgara karşı nasıl direniyorsun?",
+      "Alevin o kıvraklığı bedeninde nasıl bir hareket ihtiyacı doğuruyor?",
+      "Bir mumun üzerinde sakin misin, yoksa büyük bir yangının ilk kıvılcımı mı?"
+    ],
+    "polarities": ["kırılgan kıvılcım vs. odaklanmış güçlü ışık"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Alevin esnekliğini beden kaslarında hissetmek, hayatın rüzgarlarına karşı kırılmadan bükülebilmeyi öğrenmek.",
+    "coOccurringSymbols": ["mum", "karanlık", "rüzgar"],
+    "emotionalTone": ["merak", "endise"],
+    "sampleInterpretation": "Sen o karanlığın ortasındaki narin alevsin; uyanık hayatının hangi soğuk köşesini ısıtmak için titreyip duruyorsun?"
+  },
+  {
+    "name": "rüzgar",
+    "nameEN": "wind",
+    "category": "nature",
+    "gestaltPerspective": "Görünmez ama etkileri hissedilen zihinsel süreçleri, uyanık hayatta esip geçen değişim dalgalarını simgeliyor olabilir.",
+    "youAreStatement": "Sen o rüzgarsın; sınırları aşan, dokunduğu her şeyi harekete geçiren, bazen yıkan bazen ferahlatansın.",
+    "explorationQuestions": [
+      "Rüzgar olarak estiğinde neyi yerinden ediyorsun?",
+      "Bedeninde rüzgarın o serin dokunuşunu hissettiğinde hangi heyecan uyanıyor?",
+      "Fırtınaya dönüşüp her şeyi yıkmak isteyen o öfkeni nerede saklıyorsun?"
+    ],
+    "polarities": ["hafif ferahlık vs. yıkıcı kasırga"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Rüzgarın getirdiği değişim enerjisini kabullenmek, hayatın durağanlaşan alanlarını canlandırmak.",
+    "coOccurringSymbols": ["bulut", "ağaç", "uçurtma"],
+    "emotionalTone": ["merak", "huzur"],
+    "sampleInterpretation": "Sen o sınır tanımayan rüzgarsın; uyanık hayatının o tozlu köşelerini temizlemek için esip duruyorsun."
+  },
+  {
+    "name": "fırtına",
+    "nameEN": "storm",
+    "category": "nature",
+    "gestaltPerspective": "Psişede bastırılan çatışmaların, Topdog ile Underdog arasındaki amansız savaşın patlama noktasına gelmesini simgeler.",
+    "youAreStatement": "Sen o fırtınasın; göğü gürleten, şimşekler çaktıran, içindeki tüm o birikmiş gerilimi boşaltansın.",
+    "explorationQuestions": [
+      "Fırtına olarak kime gürlüyor, hangi şimşeği kime doğrultuyorsun?",
+      "Bu fırtınanın altındaki o dilsiz acıyı dindirmek için neye ihtiyacın var?",
+      "Fırtına dindiğinde bedeninde nasıl bir hafifleme hissediyorsun?"
+    ],
+    "polarities": ["yıkım/gerilim vs. deşarj/arınma"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Fırtınanın öfkesini ve gücünü seans odasında 'Boş Sandalye' ile ifade ederek içsel gerilimi boşaltmak.",
+    "coOccurringSymbols": ["şimşek", "yağmur", "rüzgar"],
+    "emotionalTone": ["endise", "diger"],
+    "sampleInterpretation": "Sen o kaçınılmaz fırtınasın; bunca zaman sessizce içine attığın o gürültüyü artık dışarıya haykırıyorsun."
+  },
+  {
+    "name": "deprem",
+    "nameEN": "earthquake",
+    "category": "nature",
+    "gestaltPerspective": "Rüyayı görenin uyanık hayatındaki inanç sistemlerinin, yapay güven alanlarının temelinden sarsılmasını simgeler.",
+    "youAreStatement": "Sen o depremsin; yerin altından gelen, en sağlam binaları bile sarsan, sahte temelleri yıkan büyük güçsün.",
+    "explorationQuestions": [
+      "Deprem olarak rüyayı görenin hangi katı, esnemeyen düşüncelerini sarsıyorsun?",
+      "Sarsıntı sırasında bedeninde oluşan o titremeyi doğrudan hissedebiliyor musun?",
+      "Yıkılan o binaların enkazından hangi parçanı kurtaracaksın?"
+    ],
+    "polarities": ["katı güvenlik vs. sarsıcı gerçeklik/dönüşüm"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Sarsıntıyı bir felaket olarak değil, esnemeyen katı savunmaların kırılması ve toprağa yakınlaşma olarak yaşamak.",
+    "coOccurringSymbols": ["ev", "enkaz", "yıkım"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o sarsıcı depremsin; uyanık hayatında üzerine titrediğin o sahte güvenceleri yıkıp seni kendi çıplak gerçeğinle yüzleştiriyorsun."
+  },
+  {
+    "name": "volkan",
+    "nameEN": "volcano",
+    "category": "nature",
+    "gestaltPerspective": "Yıllarca en dipte bastırılan, uyanık hayatta kibarlık maskesiyle gizlenen lavların (öfke, tutku, cinsellik) patlamasını yansıtır.",
+    "youAreStatement": "Sen o volkansın; yıllarca sessiz kalan ama içinde fokurdayan o lavları artık yeryüzüne püskürtmek isteyensin.",
+    "explorationQuestions": [
+      "İçindeki o sıcak lavları dışarı fırlattığında bedeninde nasıl bir genişleme hissediyorsun?",
+      "Yakıp geçtiğin o yamaçlar uyanık hayatındaki hangi yapay ilişkileri temsil ediyor?",
+      "Sessizce beklediğin o yıllarda içindeki enerjiyi kendine nasıl çevirdin?"
+    ],
+    "polarities": ["sessiz/sakin dış yüzey vs. fokurdayan iç dünya"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Volkanın püskürme enerjisini (bağırmak, beden gücünü hissetmek) güvenli bir alanda yaşamak ve hayati enerjiyi sahiplenmek.",
+    "coOccurringSymbols": ["lav", "kül", "dağ"],
+    "emotionalTone": ["endise", "diger"],
+    "sampleInterpretation": "Sen o patlayan volkansın; uyanık hayatındaki o sahte nezaket maskesini eritip içindeki o yakıcı gerçeği haykırıyorsun."
+  },
+  {
+    "name": "güneş",
+    "nameEN": "sun",
+    "category": "nature",
+    "gestaltPerspective": "Yaşam enerjisini, farkındalığı, her şeyi aydınlatan bilinci ve uyanık yaşamın aktif parlasını simgeler.",
+    "youAreStatement": "Sen o güneşsin; aydınlatan, ısıtan, karanlıkta kalan her şeyi görünür kılan o devasa yaşam kaynağısın.",
+    "explorationQuestions": [
+      "Bu güneş olarak rüyayı görenin hangi karanlık köşesini aydınlatıyorsun?",
+      "Aşırı sıcaklığınla çevrendeki çiçekleri kurutuyor musun, yoksa onları besliyor musun?",
+      "Bulutların arkasına saklandığında içindeki o farkındalık nereye kayboluyor?"
+    ],
+    "polarities": ["şifalı sıcaklık vs. yakıcı güç"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Güneşin o besleyici sıcaklığını kalbinde hissetmek, uyanık hayatta kendi parlaklığını ve gücünü sergilemekten korkmamak.",
+    "coOccurringSymbols": ["gökyüzü", "bulut", "çiçek"],
+    "emotionalTone": ["huzur", "merak"],
+    "sampleInterpretation": "Belki de sen o her yeri ısıtan güneşsin; uyanık hayatının o karanlık kalmış, üşüyen köşelerini nihayet aydınlatıyorsun."
+  },
+  {
+    "name": "ay",
+    "nameEN": "moon",
+    "category": "nature",
+    "gestaltPerspective": "Sezgisel dünyayı, döngüselliği, gölgede kalan hisleri ve karanlığın içindeki yumuşak farkındalığı simgeler.",
+    "youAreStatement": "Sen o aysın; karanlığın içinde usulca parlayan, gelgitleri yöneten, gizemli ve döngüsel olansın.",
+    "explorationQuestions": [
+      "Hangi evrendesin (hilal/dolunay), bu evren içsel enerjinin hangi durumuna denk geliyor?",
+      "Işığınla rüyayı görenin hangi gecesini aydınlatıyorsun?",
+      "Karanlık yüzünde göstermekten korktuğun hangi sırrı saklıyorsun?"
+    ],
+    "polarities": ["yumuşak aydınlık vs. karanlık/gizemli döngüler"],
+    "contactDynamic": "confluence",
+    "integrationHint": "Ayın döngüselliğini (bazen tam, bazen eksik olmayı) kabul etmek; uyanık hayattaki iniş çıkışlarını normalleştirmek.",
+    "coOccurringSymbols": ["gece", "yıldız", "gelgit"],
+    "emotionalTone": ["huzur", "uzuntu"],
+    "sampleInterpretation": "Sen o gökteki gümüş aysın; uyanık hayatındaki o rasyonel zihnini susturup gecenin ve sezgilerin sesini dinliyorsun."
+  },
+  {
+    "name": "yıldız",
+    "nameEN": "star",
+    "category": "nature",
+    "gestaltPerspective": "Uzaktaki umutları, içsel rehberliği, kişinin kendi potansiyeline dair parıltıları veya ulaşılamaz kabul edilen idealleri yansıtır.",
+    "youAreStatement": "Sen o yıldızsın; çok uzakta olan ama karanlığın en koyu anında bile yön gösteren o küçük ışık noktasısın.",
+    "explorationQuestions": [
+      "Gökyüzünde tek başına mısın, bir takım yıldızının parçası mısın?",
+      "Rüyayı gören kişi sana ulaşmaya çalışırken neden bu kadar uzaktasın?",
+      "Kayıp giden bir yıldız olsan, geride nasıl bir iz bırakmak istersin?"
+    ],
+    "polarities": ["yüksek idealler vs. yalnızlık/ulaşılamazlık"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Yıldızın o uzak ışığını yeryüzüne indirmek, kendi içindeki rehber gücü sahiplenerek öz-desteğe geçmek.",
+    "coOccurringSymbols": ["gece", "ay", "gökyüzü"],
+    "emotionalTone": ["merak", "uzuntu"],
+    "sampleInterpretation": "Sen o parıldayan yıldızsın; uyanık hayatının o zifiri karanlığında bile kendi yolunu bulacak o içsel ışığa sahipsin."
+  },
+  {
+    "name": "bulut",
+    "nameEN": "cloud",
+    "category": "nature",
+    "gestaltPerspective": "Zihni bulandıran düşünceleri, bastırılmış ama henüz dökülmemiş duyguları veya temas sınırını kapatan sis perdesini simgeler.",
+    "youAreStatement": "Sen o bulutsun; gökyüzünde süzülen, şekilden şekle giren, bazen güneşi kapatan bazen de yağmura dönüşensin.",
+    "explorationQuestions": [
+      "İçinde ne biriktiriyorsun, ağırlığından kurtulmak için neye ihtiyacın var?",
+      "Rüzgar seni sürüklerken akışta mısın?",
+      "Hangi şekle bürünüyorsun, rüyayı gören senin bu şekline baktığında ne hissediyor?"
+    ],
+    "polarities": ["hafiflik/süzülme vs. ağırlaşma/fırtına öncesi"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Ağırlaşan bulutları yağmur olarak serbest bırakmak; gözyaşlarını döküp zihinsel karmaşayı dağıtmak.",
+    "coOccurringSymbols": ["gökyüzü", "rüzgar", "yağmur"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o gökteki bulutsun; artık o eski ağır yüklerini yağmur olup serbest bırakmanın ve hafiflemenin zamanı gelmedi mi?"
+  },
+  {
+    "name": "sis",
+    "nameEN": "fog",
+    "category": "nature",
+    "gestaltPerspective": "Gerçeklikle doğrudan temas kurmayı engelleyen, kafası karışık zihinsel süreçleri ve yön kaybını simgeler.",
+    "youAreStatement": "Sen o sissin; her yeri kaplayan, sınırları belirsizleştiren, gerçekliği gözlerden saklayarak koruyansın.",
+    "explorationQuestions": [
+      "Sis olarak neyi görmeyi engelliyorsun, o gerçeği saklayarak rüyayı göreni neden koruyorsun?",
+      "Dokunduğun o soğuk ve nemli his teninde ne uyandırıyor?",
+      "Güneş açtığında nereye kaybolacaksın, neyle yüzleşeceksin?"
+    ],
+    "polarities": ["gizleyici koruma vs. yön kaybı/belirsizlik"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Sisin içinde debelenmeyi bırakıp durmak; 'Şu an önümü göremiyorum ve bu belirsizlikle kalıyorum' diyebilmek.",
+    "coOccurringSymbols": ["yol", "orman", "fener"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o yoğun sissin; uyanık hayatındaki o sarsıcı gerçekle hemen yüzleşmemek için etrafına bu puslu duvarı örüyorsun."
+  },
+  {
+    "name": "gece",
+    "nameEN": "night",
+    "category": "nature",
+    "gestaltPerspective": "Benliğin gölge yönlerini, bastırılmış dürtüleri, bilinmeyenin tekinsizliğini ve duyusal dinlenmeyi yansıtır.",
+    "youAreStatement": "Sen o gecesin; tüm sesleri susturan, sırları karanlığında gizleyen, rüyaların canlandığı o derin rahimsin.",
+    "explorationQuestions": [
+      "Gece olarak rüyayı görenden neyi saklıyorsun?",
+      "Karanlığında parlayan o ay ve yıldızlar senin hangi gizli kaynakların?",
+      "Şafak vakti yaklaştığında karanlığından vazgeçmek uyanık hayatında neyi bırakmaktır?"
+    ],
+    "polarities": ["dinlendirici sessizlik vs. tekinsiz karanlık"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Gecenin sessizliğini ve karanlığını kabul etmek; dışarıdaki gürültüyü kesip kendi derinliğiyle dost olmak.",
+    "coOccurringSymbols": ["ay", "yıldız", "sokak lambası"],
+    "emotionalTone": ["endise", "huzur"],
+    "sampleInterpretation": "Sen o gizemli gecesin; uyanık hayatındaki o rasyonel maskelerini susturup içindeki o derin sesleri dinliyorsun."
+  },
+  {
+    "name": "gündüz",
+    "nameEN": "daytime",
+    "category": "nature",
+    "gestaltPerspective": "Bilincin aydınlığını, sosyal rolleri, uyanık hayatın aktif eylemlerini ve görünür olma arzusunu simgeler.",
+    "youAreStatement": "Sen o gündüzsün; her şeyi görünür kılan, maskeleri taktıran, uyanık hayatın o telaşlı koşuşturmacasını başlatansın.",
+    "explorationQuestions": [
+      "Gündüz olarak rüyayı görene hangi sorumlulukları yüklüyorsun?",
+      "Bu parlak ışığın altında saklamaya çalıştığın o küçük gölge nerede duruyor?",
+      "Güneşin en tepede olduğu o anda teninde hissettiğin o hararet neyin heyecanı?"
+    ],
+    "polarities": ["görünürlük/eylem vs. maskeler/sosyal baskı"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Gündüzün getirdiği aktif enerjiyi sahte roller için değil, kendi otantik eylemlerini yaratmak için kullanmak.",
+    "coOccurringSymbols": ["güneş", "sokak", "kalabalık"],
+    "emotionalTone": ["merak", "diger"],
+    "sampleInterpretation": "Sen o aydınlık gündüzsün; uyanık hayatında artık saklanmayı bırakıp kendi gücünle ve otantikliğinle görünme zamanın geldi."
+  },
+  {
+    "name": "orman",
+    "nameEN": "forest",
+    "category": "nature",
+    "gestaltPerspective": "Kişinin kendi içsel derinliklerini, bastırılmış yabani dürtülerini, karmaşık duygusal ağını ve büyüme potansiyelini simgeler.",
+    "youAreStatement": "Sen o ormansın; sık ağaçlarla kaplı, içinde hem şifalı otlar hem de vahşi hayvanlar barındıran o devasa canlı ekosistemsin.",
+    "explorationQuestions": [
+      "Orman olarak rüyayı görene hangi gizli geçitleri sunuyorsun?",
+      "Ağaçlarının sık yaprakları arasından göğe bakan o gövden ne kadar güçlü?",
+      "İçinde yürüyen o insandan korkuyor musun, yoksa onu kucaklıyor musun?"
+    ],
+    "polarities": ["şifalı doğallık vs. yabanıl korku"],
+    "contactDynamic": "projection",
+    "integrationHint": "Ormanın o karmaşık, yabani ama canlı yapısını sahiplenmek, kendi doğallığına geri dönmek.",
+    "coOccurringSymbols": ["ağaç", "patika", "vahşi hayvan"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o balta girmemiş ormansın; uyanık hayatındaki o yapay kuralları yırtıp atarak kendi yabanıl doğanı keşfetmeye çağırıyorsun."
+  },
+  {
+    "name": "ağaç",
+    "nameEN": "tree",
+    "category": "nature",
+    "gestaltPerspective": "Bireyin kendi bütünsel varlığını, gelişim potansiyelini, kök salma ihtiyacını ve göğe yükselme arzusunu simgeler.",
+    "youAreStatement": "Sen o ağaçsın; kökleri toprağın derinliklerinde, dalları göğe uzanan, rüzgarda esneyen ama yıkılmayan o bilge gövdesin.",
+    "explorationQuestions": [
+      "Ağaç olarak yaprakların gür mü yoksa kurumuş mu?",
+      "Köklerinin toprakla teması nasıl, uyanık hayatında seni ayakta tutan şey ne?",
+      "Fırtına estiğinde gövdenle esneyebiliyor musun?"
+    ],
+    "polarities": ["kök salma vs. dallanıp büyüme"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Ağacın o dik duruşunu, köklerinin sağlamlığını beden omurgasında hissetmek; uyanık hayatta kendi alanını sahiplenmek.",
+    "coOccurringSymbols": ["toprak", "kök", "rüzgar"],
+    "emotionalTone": ["huzur", "merak"],
+    "sampleInterpretation": "Sen o kadim ağaçsın; uyanık hayatının tüm fırtınalarına rağmen köklerinle toprağa sımsıkı bağlı ve canlısın."
+  },
+  {
+    "name": "çiçek",
+    "nameEN": "flower",
+    "category": "nature",
+    "gestaltPerspective": "Bireyin kırılgan güzelliğini, hassas uyanışlarını, açılma arzusunu veya uyanık hayattaki sahte yapaylıkları simgeler.",
+    "youAreStatement": "Sen o çiçeksin; tomurcuktan açan, renklerinle dünyayı süsleyen ama rüzgarda kolayca yaprakları dökülensin.",
+    "explorationQuestions": [
+      "Çiçek olarak açtığında o kokun teninde ne hissettiriyor?",
+      "Bir saksıda tutsak mısın, yoksa dağ başında özgürce mi açıyorsun?",
+      "Plastik bir çiçek misin, yoksa çürümeyi de kabul eden otantik bir canlı mı?"
+    ],
+    "polarities": ["hassas güzellik vs. kırılganlık/solma"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Çiçeğin o narin, kırılgan ama otantik yapısını kabul etmek; uyanık hayatta mükemmel görünmek yerine gerçek olmayı seçmek.",
+    "coOccurringSymbols": ["bahçe", "toprak", "arı"],
+    "emotionalTone": ["huzur", "uzuntu"],
+    "sampleInterpretation": "Sen o narin çiçeksin; artık o korunaklı tomurcuğundan çıkıp dünyaya kendi gerçek renklerini göstermeye ne dersin?"
+  },
+  {
+    "name": "toprak",
+    "nameEN": "soil",
+    "category": "nature",
+    "gestaltPerspective": "Varoluşun temelini, bedensel duyumları, besleyiciliği ve her şeyin geri döndüğü o nihai gerçekliği simgeler.",
+    "youAreStatement": "Sen o topraksın; her şeyi kabul eden, tohumları besleyip filizlendiren, üzerine basılan ama her şeyi taşıyansın.",
+    "explorationQuestions": [
+      "Kuru ve çatlak mısın, yoksa nemli ve verimli mi?",
+      "Üzerine basan o ayaklara karşı ne hissediyorsun?",
+      "Derinliklerinde sakladığın o tohumun filizlenmesi için neye ihtiyacı var?"
+    ],
+    "polarities": ["ezilmiş toprak vs. besleyici/verimli anaç güç"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Toprakla temas kurmak; bedensel olarak ayak tabanlarını, ağırlığını hissetmek ve güvende olduğunu bilmek.",
+    "coOccurringSymbols": ["ağaç", "tohum", "ayak"],
+    "emotionalTone": ["huzur", "merak"],
+    "sampleInterpretation": "Sen o kadim topraksın; uyanık hayatının tüm yüklerini taşıyacak o sessiz, sarsılmaz güce ve berekete sahipsin."
+  },
+  {
+    "name": "dağ",
+    "nameEN": "mountain",
+    "category": "nature",
+    "gestaltPerspective": "Gücü, sarsılmaz duruşu, aşılması gereken büyük engelleri veya kişinin kendi zirve potansiyelini simgeler.",
+    "youAreStatement": "Sen o dağsın; başı dumanlı, göğe kafa tutan, rüzgarlara ve fırtınalara göğüs geren o sarsılmaz gövdesin.",
+    "explorationQuestions": [
+      "Uyanık hayatında kimlere siper oluyor, kimleri rüzgardan koruyorsun?",
+      "Zirvene ulaşmaya çalışan rüyayı görene o dik yollarınla neden meydan okuyorsun?",
+      "İçinde sakladığın o madenler uyanık hayatında nasıl açığa çıkacak?"
+    ],
+    "polarities": ["sarsılmaz güç vs. aşılması zor katılık"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Dağın sarsılmaz gücünü bedeninde hissetmek, uyanık hayattaki küçük sarsıntılardan korkmamayı öğrenmek.",
+    "coOccurringSymbols": ["kar", "bulut", "tırmanış"],
+    "emotionalTone": ["huzur", "uzuntu"],
+    "sampleInterpretation": "Sen o sarsılmaz dağsın; uyanık hayatında her fırtınada yıkılacakmış gibi hissettiğinde o yüce gücünü hatırla."
+  },
+  {
+    "name": "mağara",
+    "nameEN": "cave",
+    "category": "nature",
+    "gestaltPerspective": "Kişinin kendi içine çekilme ihtiyacını, bastırılmış gölge yönlerini veya rahim benzeri güvenli sığınağını simgeler.",
+    "youAreStatement": "Sen o mağarasın; karanlık, sessiz, dış dünyadan kaçanları saklayan, içinde kadim sırlar barındıransın.",
+    "explorationQuestions": [
+      "İçine giren o insandan neyi saklıyorsun?",
+      "Karanlık köşende bekleyen o canavarla yüzleşmeye hazır mısın?",
+      "Dış dünyayla arana ördüğün bu taş sınır seni uyanık hayatında kime karşı koruyor?"
+    ],
+    "polarities": ["güvenli sığınak vs. karanlık tuzak/korku"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Mağaranın koruyucu karanlığında bir süre dinlenmeyi kabul etmek, ancak orayı bir hapishaneye dönüştürmeden gün ışığına çıkmak.",
+    "coOccurringSymbols": ["karanlık", "meşale", "canavar"],
+    "emotionalTone": ["endise", "huzur"],
+    "sampleInterpretation": "Sen o sessiz mağarasın; uyanık hayatının o gürültüsünden kaçıp kendi derinliklerinde sakladığın o hazineyle buluşuyorsun."
+  },
+  {
+    "name": "çöl",
+    "nameEN": "desert",
+    "category": "nature",
+    "gestaltPerspective": "Organismik öz-düzenlemenin tıkandığı, duygusal kuruluğu, çaresizlik hissini veya çölün çiçeklenmesi potansiyelini yansıtır.",
+    "youAreStatement": "Sen o çölsün; sonsuz uzanan, kuru, hiçbir canlıya geçit vermeyen ama içinde gizli vahalara can verensin.",
+    "explorationQuestions": [
+      "Bu kuruluk bedeninde hangi susuzluğa karşılık geliyor?",
+      "Plastik çiçeklerle mi çölü yeşertmeye çalışıyorsun, yoksa fırtınayı mı bekliyorsun?",
+      "En derinde sakladığın o vaha uyanık hayatında nerede gizli?"
+    ],
+    "polarities": ["sonsuz kuruluk vs. vaha/gizli bereket"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Çölün o sessizliğini kabul etmek; oradaki çaresizlikle kalıp içsel suyun kendiliğinden fışkırmasını beklemek.",
+    "coOccurringSymbols": ["kum", "güneş", "vaha"],
+    "emotionalTone": ["uzuntu", "merak"],
+    "sampleInterpretation": "Sen o uçsuz bucaksız çölsün; uyanık hayatında o sahte çözümleri bırakıp kendi içindeki vahayı bulmaya davet ediliyorsun."
+  },
+  {
+    "name": "ada",
+    "nameEN": "island",
+    "category": "nature",
+    "gestaltPerspective": "Bireyin sınırlarını korumak için çevresinden tamamen koptuğu o derin izolasyonu simgeler.",
+    "youAreStatement": "Sen o adasın; dört bir yanın sularla çevrili, dış dünyadan kopmuş, kendi kendine yetmeye çalışırken yalnız kalansın.",
+    "explorationQuestions": [
+      "Dört bir yanının suyla çevrili olması ne hissettiriyor?",
+      "Kıyına yanaşmaya çalışan o sandala izin verecek misin?",
+      "Etrafındaki o suları aşmak uyanık hayatında kiminle köprü kurmak anlamına geliyor?"
+    ],
+    "polarities": ["bağımsız güvenlik vs. derin izolasyon"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Adayı çevreleyen suların ötesine geçmek; uyanık hayatta insanlarla sağlıklı temas kurmak için köprüler inşa etmek.",
+    "coOccurringSymbols": ["deniz", "kumsal", "sandal"],
+    "emotionalTone": ["uzuntu", "huzur"],
+    "sampleInterpretation": "Sen o okyanustaki yalnız adasın; uyanık hayatındaki o aşırı bağımsızlık maskenin altındaki o derin bağlantı ihtiyacını gizliyorsun."
+  },
+  {
+    "name": "gökyüzü",
+    "nameEN": "sky",
+    "category": "nature",
+    "gestaltPerspective": "Genişliği, sınır tanımaz potansiyeli ya da bedensel gerçeklikten kaçıp sadece düşüncelerde yaşamasını simgeler.",
+    "youAreStatement": "Sen o gökyüzüsün; sonsuz uzanan, her türlü hava durumuna ev sahipliği yapan ama hiçbirinden etkilenmeyen o büyük boşluksun.",
+    "explorationQuestions": [
+      "Gökyüzü olarak şu an berrak mısın, bulutlarla mı kaplısın?",
+      "Rüyayı gören kişinin ayaklarını yerden kesip onu boşlukta tutarak neyi engelliyorsun?",
+      "Yeryüzüyle temas kurmak bedeninde neyi değiştirecek?"
+    ],
+    "polarities": ["zihinsel genişlik vs. yere basamama/kopukluk"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Gökyüzünün o genişliğini bedene almak ancak ayakları da toprağa sağlam basarak uyanık hayatı sürdürmek.",
+    "coOccurringSymbols": ["bulut", "güneş", "kuş"],
+    "emotionalTone": ["huzur", "merak"],
+    "sampleInterpretation": "Sen o uçsuz bucaksız gökyüzüsün; uyanık hayatının tüm fırtınalarına rağmen içindeki o derin, sakin mavi boşluğu her zaman koruyorsun."
+  },
+  {
+    "name": "gökkuşağı",
+    "nameEN": "rainbow",
+    "category": "nature",
+    "gestaltPerspective": "Fırtına sonrası uyanan umudu, içsel kutupların renkli uyumunu veya geçici güzellikleri simgeler.",
+    "youAreStatement": "Sen o gökkuşağısın; fırtınadan sonra açan, tüm o farklı renklerini (polaritelerini) gökyüzünde bir köprü gibi sergileyensin.",
+    "explorationQuestions": [
+      "Renklerin arasında bir ayrım yapıyor musun?",
+      "Gökyüzündeki bu geçici duruşun uyanık hayatında neye karşılık geliyor?",
+      "İki ucunla nereye dokunuyorsun?"
+    ],
+    "polarities": ["geçici yanılsama vs. renklerin/kutupların uyumu"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Tüm renklerini (öfke, şefkat, hüzün) bütünleştirmek; her bir kutbuna hayatında yer açmak.",
+    "coOccurringSymbols": ["yağmur", "bulut", "güneş"],
+    "emotionalTone": ["huzur", "merak"],
+    "sampleInterpretation": "Sen o rengarenk gökkuşağısın; içindeki o en karanlık fırtınaların bile nasıl büyük bir güzelliğe dönüşebileceğini kendine kanıtlıyorsun."
+  },
+  {
+    "name": "şimşek",
+    "nameEN": "lightning",
+    "category": "nature",
+    "gestaltPerspective": "Aniden ortaya çıkan farkındalık anlarını, bastırılmış öfkenin ani deşarjını veya sarsıcı gerçeği simgeler.",
+    "youAreStatement": "Sen o şimşeksin; karanlığı bir anda yırtıp geçen, göz kamaştıran, değdiği yeri yakan o saf ve sarsıcı enerjisin.",
+    "explorationQuestions": [
+      "Şimşek olarak nereye düşüyor, kime vuruyorsun?",
+      "Karanlığı aydınlattığında uyanık hayatına dair hangi gerçeği gösterdin?",
+      "Bedeninde bu şimşeğin gerilimini nerede hissediyorsun?"
+    ],
+    "polarities": ["ani farkındalık vs. yıkıcı öfke"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Şimşeğin o güçlü ve sarsıcı enerjisini uyanık hayatta yaratıcı bir güce dönüştürmek.",
+    "coOccurringSymbols": ["bulut", "fırtına", "gök gürültüsü"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o karanlığı yırtan şimşeksin; uyanık hayatında saklandığın o konfor alanını yıkarak seni o büyük gerçekle yüzleştiriyorsun."
+  },
+  {
+    "name": "bataklık",
+    "nameEN": "swamp",
+    "category": "nature",
+    "gestaltPerspective": "Bireyin çıkış yolu bulamadığı o derin tıkanmışlığı, confluence içinde boğulma hissini simgeler.",
+    "youAreStatement": "Sen o bataklıksın; çeken, hareket ettikçe daha da dibe boğan, çürüyen yaprakları ve gizli canlıları saklayansın.",
+    "explorationQuestions": [
+      "Rüyayı görenin ayaklarını neden aşağıya çekiyorsun?",
+      "Debelenmeyi bırakıp bedenini bataklığa teslim ettiğinde ciğerlerindeki baskı nasıl değişiyor?",
+      "Hayatındaki hangi zehirli ilişki kalıbı seni böyle dibe çekiyor?"
+    ],
+    "polarities": ["çamurlu tutsaklık vs. debelenmeyi bırakıp teslim olma"],
+    "contactDynamic": "confluence",
+    "integrationHint": "Bataklıkta debelenmeyi kesmek; 'Sıkıştım ve buradayım' diyerek uyanık hayattaki o tıkanmışlığı kabul etmek.",
+    "coOccurringSymbols": ["çamur", "sis", "sazlık"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o karanlık bataklıksın; uyanık hayatında debelenerek kaçmaya çalıştığın o gerçeği ancak durarak çözümleyebilirsin."
+  },
+  {
+    "name": "kaya",
+    "nameEN": "rock",
+    "category": "nature",
+    "gestaltPerspective": "Duygusuzluğu, direnci, sarsılmaz sınırları veya uyanık hayatta bireyin üstlendiği ağır yükleri simgeler.",
+    "youAreStatement": "Sen o kayasın; sert, rüzgarda aşınmayan, hiçbir duyguyu içeri sızdırmayan, kaskatı duransın.",
+    "explorationQuestions": [
+      "Bu sertliğinle hangi acıyı gizliyorsun?",
+      "Sana çarpan dalgalara karşı hissettiğin o sarsılmazlık kime karşı ördüğün duvar?",
+      "Bedeninde bu kayanın katı ağırlığını nerede hissediyorsun?"
+    ],
+    "polarities": ["sarsılmaz güç vs. katılık/duygusuzluk"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Kayanın o güçlü sınır koruma özelliğini sahiplenmek ama gerektiğinde esneyebilmeyi denemek.",
+    "coOccurringSymbols": ["dağ", "uçurum", "deniz"],
+    "emotionalTone": ["uzuntu", "diger"],
+    "sampleInterpretation": "Sen o aşınmaz kayasın; uyanık hayatında incinmemek için ördüğün o katı duvarların arkasındaki o kırılgan canlılığı gizliyorsun."
+  },
+  {
+    "name": "uçurum",
+    "nameEN": "cliff",
+    "category": "nature",
+    "gestaltPerspective": "Büyük bir varoluşsal kararın eşiğini, düşme korkusunu veya uyanık hayattaki risk sınırını temsil eder.",
+    "youAreStatement": "Sen o uçurumsun; rüyayı göreni o keskin kenarında yürüten, derin boşluğunla hem korkutan hem de özgürlüğe çağıran sınır çizgisisin.",
+    "explorationQuestions": [
+      "O keskin kenarında yürüyen insana ne fısıldıyorsun?",
+      "Boşluğunla onu aşağıya mı çekiyorsun, uçmayı mı öğretiyorsun?",
+      "Uçurumun kenarında durmak uyanık hayatında hangi riski almaktır?"
+    ],
+    "polarities": ["tehlikeli kenar vs. derin özgür boşluk"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Uçurumun kenarındaki panik hissiyle bedensel temas kurmak; uyanık hayatta cesaret edilmesi gereken kararları sahiplenmek.",
+    "coOccurringSymbols": ["kaya", "düşmek", "rüzgar"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o keskin uçurumsun; uyanık hayatında artık o güvenli ama dar sınırlarında kalmak yerine o derin boşluğa bakma cesaretini arıyorsun."
+  },
+  {
+    "name": "kaynak suyu",
+    "nameEN": "spring water",
+    "category": "nature",
+    "gestaltPerspective": "Tıkanmışlık sonrası yeniden uyanan saf yaşam enerjisini, satori anını ve kendiliğindenliği simgeler.",
+    "youAreStatement": "Sen o kaynak suyusun; kayaların arasından sızan, toprağın derinliklerinden fışkıran o taze, duru ve saf yaşam gücüsün.",
+    "explorationQuestions": [
+      "Kayaların o dar yarıklarından çıkarken ne kadar coşkulusun?",
+      "Dokunduğun o toprağa nasıl bir can veriyorsun?",
+      "Bunca zaman yerin altında kilitli kalmak sana ne hissettirdi?"
+    ],
+    "polarities": ["kilitli tutulma vs. kendiliğinden fışkırma"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Kaynaktan akan suyun o taze canlılığını bedeninde (özellikle nefesinde) hissetmek; uyanık hayatta hislerini ertelememek.",
+    "coOccurringSymbols": ["kaya", "toprak", "orman"],
+    "emotionalTone": ["huzur", "merak"],
+    "sampleInterpretation": "Sen o kayaların arasından sızan berrak kaynak suyusun; uyanık hayatında uzun süredir bastırdığın o taze enerjiyi artık özgürce akıtıyorsun."
+  },
+  {
+    "name": "tohum",
+    "nameEN": "seed",
+    "category": "nature",
+    "gestaltPerspective": "Bireyin içindeki saklı, henüz açığa çıkmamış potansiyeli ve gelişimsel özünü simgeler.",
+    "youAreStatement": "Sen o tohumsun; sert kabuğunun altında devasa bir ormanın haritasını saklayan, çatlamak ve büyümek için sabırsızlanansın.",
+    "explorationQuestions": [
+      "Tohum olarak karanlık toprağın altında neyi bekliyorsun?",
+      "Çatlayıp filizlenmek için o sert kabuğundan vazgeçmeye hazır mısın?",
+      "İçindeki o büyük ağaç uyanık hayatında ne zaman yeşerecek?"
+    ],
+    "polarities": ["korunaklı kabuk vs. çatlama/büyüme riskleri"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Kabuğu çatlatma cesaretini (risk almayı) bedensel esnemelerle hissetmek; uyanık hayatta gelişimsel adımlar atmak.",
+    "coOccurringSymbols": ["toprak", "ağaç", "yağmur"],
+    "emotionalTone": ["merak", "endise"],
+    "sampleInterpretation": "Sen o toprağın altındaki narin tohumsun; uyanık hayatında artık o korunaklı kabuğunu yırtıp kendi gerçeğine uyanıyorsun."
+  },
+  {
+    "name": "dal",
+    "nameEN": "branch",
+    "category": "nature",
+    "gestaltPerspective": "Bireyin çevreyle kurduğu o ince temas kollarını, sınırlarını veya hayata tutunma çabasını simgeler.",
+    "youAreStatement": "Sen o dalsın; ağacın gövdesinden uzanan, rüzgarda sallanan ama yine de yapraklarını göğe doğru açmaya çalışan sınır kolusun.",
+    "explorationQuestions": [
+      "Dal olarak kırılmaktan korkuyor musun?",
+      "Çevrene ne kadar uzanabiliyorsun?",
+      "Üzerindeki o kuşlar senin uyanık hayatındaki hangi geçici sorumlulukların?"
+    ],
+    "polarities": ["esneklik vs. katılaşma/kırılma"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Dalın esnekliğini omuz ve kollarında hissetmek; uyanık hayatta esnek temas yolları aramak.",
+    "coOccurringSymbols": ["ağaç", "yaprak", "kuş"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o rüzgarda sallanan narin dalsın; uyanık hayatının tüm fırtınalarına rağmen kırılmadan bükülebilen o içsel esnekliğe sahipsin."
+  },
+  {
+    "name": "yaprak",
+    "nameEN": "leaf",
+    "category": "nature",
+    "gestaltPerspective": "Geçiciliği, uyanık hayattaki hassas duyarlılığı veya döngüsel sonlanmaları simgeler.",
+    "youAreStatement": "Sen o yapraksın; rüzgarda titreyen, yeşilden sarıya dönen, zamanı geldiğinde o ağaçtan (eski kalıplardan) ayrılmayı kabullenensin.",
+    "explorationQuestions": [
+      "Rüzgarda sallanırken ne hissediyorsun?",
+      "Sararıp yere düşmek senin için uyanık hayatta neyi geride bırakmaktır?",
+      "Toprakla birleştiğinde nasıl bir döngüye giriyorsun?"
+    ],
+    "polarities": ["yeşil canlılık vs. sararma/teslimiyet"],
+    "contactDynamic": "confluence",
+    "integrationHint": "Dalından kopup düşen yaprağın o süzülüşünü bedende hissetmek; uyanık hayatta eski rolleri sevgiyle bırakmak.",
+    "coOccurringSymbols": ["ağaç", "rüzgar", "sonbahar"],
+    "emotionalTone": ["uzuntu", "huzur"],
+    "sampleInterpretation": "Sen o sararan sonbahar yaprağısın; artık uyanık hayatında o miadı dolmuş eski bağlarını bırakıp toprağa karışıyorsun."
+  },
+  {
+    "name": "ev",
+    "nameEN": "house",
+    "category": "place",
+    "gestaltPerspective": "Bireyin kendisini, psişesinin mimari yapısını ve uyanık hayattaki varoluş alanını simgeler.",
+    "youAreStatement": "Sen o evsin; odalarıyla, bodrumuyla, çatısıyla rüyayı görenin tüm o yaşam deneyimini saklayansın.",
+    "explorationQuestions": [
+      "Temellerin sağlam mı?",
+      "Odalarında kimlerin dolaşmasına izin veriyorsun, hangi odayı kilitli tutuyorsun?",
+      "Pencerelerin açık mı?"
+    ],
+    "polarities": ["güvenli iç dünya vs. tehditkar dış dünya"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Evin her odasını ziyaret etmek, bodrumdaki bastırılmış acıları çatı katındaki düşüncelerle bütünleştirmek.",
+    "coOccurringSymbols": ["oda", "kapı", "bodrum"],
+    "emotionalTone": ["huzur", "endise"],
+    "sampleInterpretation": "Sen o çok odalı evsin; artık o kilitli tuttuğun gizli kapıyı cesaretle açıp içindeki o saklı alanla buluşmaya ne dersin?"
+  },
+  {
+    "name": "oda",
+    "nameEN": "room",
+    "category": "place",
+    "gestaltPerspective": "Psişedeki özel bir deneyim alanını veya uyanık hayattaki dar temas sınırını temsil eder.",
+    "youAreStatement": "Sen o odasın; sınırları duvarlarla çizilmiş, rüyayı görenin o anki özel duygusunu saklayansın.",
+    "explorationQuestions": [
+      "Dar ve havasız mısın, yoksa geniş mi?",
+      "Duvarlarının rengi ne hissettiriyor?",
+      "Rüyayı gören kişi senin içindeyken güvende mi?"
+    ],
+    "polarities": ["güvenli sığınak vs. sıkışmışlık"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Odanın kapısını açmak, içeriye temiz nefes girmesine izin vererek sınırları esnetmek.",
+    "coOccurringSymbols": ["ev", "kapı", "mobilya"],
+    "emotionalTone": ["endise", "huzur"],
+    "sampleInterpretation": "Sen o özel odasın; uyanık hayatında artık o daraltılmış sınırlarından çıkıp genişlemeye ihtiyaç duyuyorsun."
+  },
+  {
+    "name": "bodrum",
+    "nameEN": "basement",
+    "category": "place",
+    "gestaltPerspective": "Bilinçdışının derinliklerini, geçmişte yaşanan acı verici anıları ve uyanık hayatta kaçınılan gölge parçaları temsil eder.",
+    "youAreStatement": "Sen o bodrum katısın; karanlık, rutubetli, rüyayı görenin uyanık hayatta yüzleşmekten korktuğu her şeyi depolayansın.",
+    "explorationQuestions": [
+      "Karanlık köşende hangi eski kutuyu saklıyorsun?",
+      "Merdivenlerden aşağıya inerken bedeninde ne tür bir titreme hissediyorsun?",
+      "Hangi bitmemiş işi orada bekletiyorsun?"
+    ],
+    "polarities": ["tozlu geçmiş vs. gizli yüzleşme"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Bodruma bir meşaleyle (farkındalıkla) inmek, oradaki eski yaralı çocuk parçayı kucaklayıp yukarıya çıkarmak.",
+    "coOccurringSymbols": ["merdiven", "karanlık", "örümcek ağı"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o karanlık bodrumsun; uyanık hayatında sürekli kaçtığın o derin acınla nihayet yüzleşme cesaretini gösteriyorsun."
+  },
+  {
+    "name": "çatı katı",
+    "nameEN": "attic",
+    "category": "place",
+    "gestaltPerspective": "Rüyayı görenin zihinsel alanını, entelektüel savunmalarını ve kafada yaşama halini simgeler.",
+    "youAreStatement": "Sen o çatı katısın; evin en üstünde olan, gökyüzüne yakın ama geçmişin eski tozlu düşüncelerini saklayansın.",
+    "explorationQuestions": [
+      "Her şeyi rasyonalize etmeye çalışan o zihin misin?",
+      "İçindeki o örümcek ağlı köşede çocukluğundan kalma hangi sırrı gizliyorsun?",
+      "Pencerenden bakarken yerdeki bedenini unuttun mu?"
+    ],
+    "polarities": ["zihinsel kontrol vs. bastırılmış tozlu travmalar"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Çatı katındaki tozlu anıları 'Boş Sandalye' ile çözmek, zihinden bedene inmek.",
+    "coOccurringSymbols": ["merdiven", "sandık", "örümcek ağı"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o tozlu çatı katısın; zihninde biriktirdiğin o eski kuralları temizleyip yeni bir farkındalığa yer açıyorsun."
+  },
+  {
+    "name": "merdiven",
+    "nameEN": "stairs",
+    "category": "place",
+    "gestaltPerspective": "Bireyin içsel dünyasındaki geçiş süreçlerini veya uyanık hayattaki dikey çabayı simgeler.",
+    "youAreStatement": "Sen o merdivensin; aşağıya veya yukarıya bağlayan, her basamağında rüyayı görenin o zorlu çabasını taşıyansın.",
+    "explorationQuestions": [
+      "Dik ve aşınmış mısın?",
+      "Rüyayı görene her adımda ne hissettiriyorsun?",
+      "Basamakların aniden boşluğa açıldığında panikliyor musun?"
+    ],
+    "polarities": ["yükselme vs. derinliğe inme"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Merdivenin basamaklarında acele etmeden durmak; 'Şu an bu basamaktayım ve buradayım' diyerek şimdiki ana dönmek.",
+    "coOccurringSymbols": ["koridor", "kapı", "boşluk"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o dik merdivensin; uyanık hayatında aceleyle tırmanmaya çalışmak yerine her basamağında nefes alarak ilerlemelisin."
+  },
+  {
+    "name": "koridor",
+    "nameEN": "corridor",
+    "category": "place",
+    "gestaltPerspective": "İki durum arasındaki o belirsiz geçiş aşamasını veya kararsızlığı simgeler.",
+    "youAreStatement": "Sen o uzun koridorsun; sağında solunda kapılar olan, rüyayı görene o dar, loş ve tekinsiz yolunda yürüten geçitsin.",
+    "explorationQuestions": [
+      "Sonun görünüyor mu?",
+      "Rüyayı gören kişi senin içinde yürürken neyin korkusunu taşıyor?",
+      "Kapılardan birini açıp içeri girmesini engellemek için nasıl bir barikat kurdun?"
+    ],
+    "polarities": ["arayış vs. kararsızlık/sonsuz dönüş"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Koridorun sonundaki o bilinmez kapıyı açmak, arayışı bitirip doğrudan bir odaya girmek.",
+    "coOccurringSymbols": ["kapı", "loş ışık", "gölge"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o dar koridorsun; uyanık hayatında artık o belirsiz bekleyişi bırakıp o cesur kapıyı açmaya hazırlanıyorsun."
+  },
+  {
+    "name": "kapı",
+    "nameEN": "door",
+    "category": "place",
+    "gestaltPerspective": "Benlik sınırını, yeni deneyimlere açılmayı ya da konulan katı engelleri simgeler.",
+    "youAreStatement": "Sen o kapısın; geçit veren ya da engel olan, rüyayı görenin o sınır çizgisinde duran koruyucusun.",
+    "explorationQuestions": [
+      "Kilitli misin?",
+      "Sertçe kapandığında o tahta bedeninde nasıl bir sarsıntı hissettin?",
+      "Arkanda sakladığın o sırla ne zaman yüzleşmeye hazır olacaksın?"
+    ],
+    "polarities": ["açıklık vs. engel/kilit"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Kapıyla 'Boş Sandalye' üzerinden konuşmak; kapıyı açacak o içsel gücü sahiplenmek.",
+    "coOccurringSymbols": ["anahtar", "kilit", "koridor"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o kilitli kapısın; uyanık hayatında artık o eski engellerini esnetip yepyeni bir deneyime açılmaya hazırsın."
+  },
+  {
+    "name": "pencere",
+    "nameEN": "window",
+    "category": "place",
+    "gestaltPerspective": "Algı kapılarını, dünyaya bakış açısını veya temas kurmadan sadece izleme halini simgeler.",
+    "youAreStatement": "Sen o penceresin; içeriyi dışarıya bağlayan, rüyayı görenin dünyayı izlediği ama o cam sınırla korunduğun yerdesin.",
+    "explorationQuestions": [
+      "Camın kirli mi?",
+      "Camı açıp rüzgarın içeri girmesine izin verecek misin?",
+      "Camın kırıldığında bedeninde ne tür bir ürperti hissettin?"
+    ],
+    "polarities": ["güvenli izleme vs. doğrudan temas"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Camı açıp dışarıya sarkmak; uyanık hayatta sadece bir izleyici olmayı bırakıp yaşama doğrudan katılmak.",
+    "coOccurringSymbols": ["ev", "perde", "cam kırıkları"],
+    "emotionalTone": ["uzuntu", "merak"],
+    "sampleInterpretation": "Sen o dünyaya açılan penceresin; artık o cam arkasındaki korunaklı mesafeni bırakıp yaşama doğrudan dokunma zamanın geldi."
+  },
+  {
+    "name": "bahçe",
+    "nameEN": "garden",
+    "category": "place",
+    "gestaltPerspective": "Kişinin kendi yarattığı o içsel yaşam alanını, yaratıcı gücünü veya uyanık hayattaki ilişkilerini simgeler.",
+    "youAreStatement": "Sen o bahçesin; toprağıyla, ağaçlarıyla, yabani otlarıyla rüyayı görenin o özenle büyüttüğü içsel sığınağın kendisisin.",
+    "explorationQuestions": [
+      "Bakımlı mısın yoksa yabani otlar her yerini sarmış mı?",
+      "Etrafındaki çitler seni dış dünyadan ne kadar koruyor?",
+      "Yeni bir tohumun filizlenmesi için hangi eski dalları budaman gerekiyor?"
+    ],
+    "polarities": ["özenli bakım vs. yabani ihmal"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Bahçenin bakımını üstlenmek; uyanık hayatta ihmal edilen ihtiyaçları doğrudan karşılayarak öz-desteği güçlendirmek.",
+    "coOccurringSymbols": ["çiçek", "toprak", "çit"],
+    "emotionalTone": ["huzur", "uzuntu"],
+    "sampleInterpretation": "Sen o yemyeşil bahçesin; uyanık hayatında ihmal ettiğin o içsel toprağına artık şefkatle bakım verme zamanın geldi."
+  },
+  {
+    "name": "okul",
+    "nameEN": "school",
+    "category": "place",
+    "gestaltPerspective": "İçe alınmış kuralların, performans kaygısının ve Topdog'un ahlaki sınavlarının geçtiği mekandır.",
+    "youAreStatement": "Sen o okulun; zil sesleriyle, sıralarıyla, kurallarıyla rüyayı görene o eski sorumlulukları dayatansın.",
+    "explorationQuestions": [
+      "Rüyayı görene hangi ödevleri dayatıyorsun?",
+      "Sınıfındaki o kara tahta olsan üzerine hangi kuralı yazardın?",
+      "Zil sesi bedeninde hangi eski kaygıyı uyandırıyor?"
+    ],
+    "polarities": ["kurallara uyum vs. hata yapma hakkı"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Okulun dayattığı kuralları sorgulamak; uyanık hayatta başkalarının beklentilerini karşılamak zorunda olmadığını fark etmek.",
+    "coOccurringSymbols": ["sınıf", "öğretmen", "sınav"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o kurallarla dolu okulsun; artık uyanık hayatında o sahte başarı sınavlarını bırakıp kendi otantik yolunu çiziyorsun."
+  },
+  {
+    "name": "hastane",
+    "nameEN": "hospital",
+    "category": "place",
+    "gestaltPerspective": "Bireyin kendi yaralarını, acizliğini, bakım görme ihtiyacını ya da uyanık hayattaki krizleri yansıtıyor olabilir.",
+    "youAreStatement": "Sen o hastanesin; beyaz koridorlarıyla, ilaç kokularıyla rüyayı görenin o yaralı, şifa arayan zayıf parçasını saklayansın.",
+    "explorationQuestions": [
+      "Hangi yarayı tedavi etmeye çalışıyorsun?",
+      "Ameliyat masasında kontrolü bırakmaktan korkuyor musun?",
+      "Bu steril oda bedeninde hangi duygusal uyuşukluğu simgeliyor?"
+    ],
+    "polarities": ["acizlik/hastalık vs. şifa/bakım"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Hastanedeki o yaralı parçayla 'Boş Sandalye'de konuşmak, zayıflığı ve bakıma muhtaç olmayı kabul etmek.",
+    "coOccurringSymbols": ["doktor", "ameliyat", "beyaz renk"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o şifa arayan hastanesin; uyanık hayatında güçlü görünmeye çalışmaktan yorulmuş o yaralı parçana nihayet şefkat gösteriyorsun."
+  },
+  {
+    "name": "hapishane",
+    "nameEN": "prison",
+    "category": "place",
+    "gestaltPerspective": "Bireyin kendi zihninde yarattığı katı sınırları, kendini cezalandırma mekanizmalarını simgeler.",
+    "youAreStatement": "Sen o hapishanesin; demir parmaklıklarıyla, soğuk duvarlarıyla rüyayı göreni kendi eliyle kilitlediğin o dar hücresin.",
+    "explorationQuestions": [
+      "Rüyayı görene hangi suçunun cezasını çektiriyorsun?",
+      "Parmaklıkların o soğuk demirini ellerinde hissettiğinde hangi isyan uyanıyor?",
+      "Hücrenin anahtarı aslında senin cebindeyken neden kapıyı açmıyorsun?"
+    ],
+    "polarities": ["tutsaklık vs. sorumluluk alma/özgürlük"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Gardiyan ve mahkum rollerini 'Boş Sandalye'de yüzleştirmek; cezalandırıcı iç sesi susturup kendi özgürlüğünü ilan etmek.",
+    "coOccurringSymbols": ["parmaklık", "gardiyan", "kelepçe"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o demir parmaklıklı hapishanesin; uyanık hayatında artık kendi kendini yargılamayı bırakıp o hücrenin kapısını açıyorsun."
+  },
+  {
+    "name": "ibadethanε",
+    "nameEN": "temple",
+    "category": "place",
+    "gestaltPerspective": "Maneviyatı, aşkınlık arzusunu, uyanık hayattaki ahlaki yargıları veya günahlardan arınma arzusunu simgeler.",
+    "youAreStatement": "Sen o ibadethanesin; yüksek kubbeleriyle, sessizliğiyle rüyayı görenin o vicdani sığınağını ve arınma arzusunu barındıransın.",
+    "explorationQuestions": [
+      "Rüyayı görene hangi ahlaki kuralları fısıldıyorsun?",
+      "Kubbelerinden süzülen o ışık bedeninde nasıl bir sükunet uyandırıyor?",
+      "Günahkar olduğunu düşünen parçan kimin huzurunda af diliyor?"
+    ],
+    "polarities": ["kutsal huzur vs. ahlaki baskı"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Otoriter kurallarla otantik inanç arasındaki farkı görmek; suçluluk hissini bırakıp kendini olduğun gibi kabul etmek.",
+    "coOccurringSymbols": ["kubbe", "dua", "mum"],
+    "emotionalTone": ["huzur", "uzuntu"],
+    "sampleInterpretation": "Sen o yüksek kubbeli mabetsin; uyanık hayatındaki o sahte suçluluk yargılarını bırakıp kendi özünle doğrudan temas kuruyorsun."
+  },
+  {
+    "name": "mezarlık",
+    "nameEN": "cemetery",
+    "category": "place",
+    "gestaltPerspective": "Bitmemiş işlerin gömüldüğü o tozlu müzeyi, tutulmamış yasları veya sonlanmaları yansıtır.",
+    "youAreStatement": "Sen o mezarlıksın; sessiz mermerleriyle, selvi ağaçlarıyla rüyayı görenin o geçmişte bıraktığı kayıpları saklayansın.",
+    "explorationQuestions": [
+      "Hangi eski anıyı o toprağın altında gizliyorsun?",
+      "Mezar taşlarının üzerinde yazan o isim senin uyanık hayatındaki hangi eski rolün?",
+      "Toprağın altında yatan o ölü parça ayağa kalksa uyanık hayatında neyi değiştirecek?"
+    ],
+    "polarities": ["keder/son vs. yasın tamamlanmasıyla gelen yeni yaşam"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Gömülen o eski yasları su yüzüne çıkarmak; bitmemiş işleri tamamlayarak ölü parçayı sevgiyle uğurlamak.",
+    "coOccurringSymbols": ["mezar taşı", "toprak", "ölü kişi"],
+    "emotionalTone": ["uzuntu", "huzur"],
+    "sampleInterpretation": "Sen o sessiz mezarlıksın; uyanık hayatında artık gömülmesi ve yasının tutulması gereken o eski ilişkiyi geride bırakıyorsun."
+  },
+  {
+    "name": "köprü",
+    "nameEN": "bridge",
+    "category": "place",
+    "gestaltPerspective": "İki benlik durumu arasındaki o cesur geçişi, iki insan arasındaki temas sınırını ya da karar aşamasını simgeler.",
+    "youAreStatement": "Sen o köprüsün; iki yakayı birbirine bağlayan, altından coşkun sular akarken rüyayı göreni güvenle taşıyansın.",
+    "explorationQuestions": [
+      "Altındaki o fırtınalı suya karşı ne kadar dayanıklısın?",
+      "Yarı yolda durduğunda o boşluk hissi bedeninde hangi kaygıyı tetikliyor?",
+      "Geçtiğin o karşı yaka senin uyanık hayatındaki hangi yeni başlangıçtır?"
+    ],
+    "polarities": ["bağlantı vs. boşluk/yarıda kalma"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Köprünün üzerinden cesaretle yürümek; uyanık hayattaki o büyük geçiş kararını ertelemeden kabul etmek.",
+    "coOccurringSymbols": ["nehir", "yol", "uçurum"],
+    "emotionalTone": ["merak", "endise"],
+    "sampleInterpretation": "Sen o sarsılmaz köprüsün; uyanık hayatında o eski dar kalıplarını geride bırakıp yepyeni bir geleceğe adım atıyorsun."
+  },
+  {
+    "name": "tünel",
+    "nameEN": "tunnel",
+    "category": "place",
+    "gestaltPerspective": "Bireyin içinden geçmek zorunda olduğu o dar, karanlık varoluşsal krizi ve tünelin sonundaki ışığı simgeler.",
+    "youAreStatement": "Sen o tünelsin; karanlık, dar, ucu görünmeyen ama rüyayı görene o büyük dönüşüm yolunda tutansın.",
+    "explorationQuestions": [
+      "Tünel olarak rüyayı görenin üzerine yıkılacakmış gibi dar mısın?",
+      "Duvarlarındaki o karanlık his teninde hangi korkuyu tetikliyor?",
+      "Sonunda gördüğün o küçük ışık noktasına ulaşmak uyanık hayatında neyi aşmaktır?"
+    ],
+    "polarities": ["karanlık/tıkanıklık vs. tünelin sonundaki ışık"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Tünelin karanlığında acele etmeden, korkuyu nefesle sakinleştirerek yürümeyi sürdürmek ve çıkışa ulaşmak.",
+    "coOccurringSymbols": ["karanlık", "ışık", "raylar"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o karanlık tünelsin; uyanık hayatındaki o zorlu kriz sürecinin içinden geçerken o sonundaki ışığa güveniyorsun."
+  },
+  {
+    "name": "asansör",
+    "nameEN": "elevator",
+    "category": "place",
+    "gestaltPerspective": "Bilinç düzeyleri arasındaki hızlı geçişleri, uyanık hayatta kontrol dışı iniş çıkışları simgeler.",
+    "youAreStatement": "Sen o asansörsün; rüyayı göreni aniden yukarıya (zihne) veya aşağıya (bilinçdışına) taşıyan o dar metal kabinsin.",
+    "explorationQuestions": [
+      "Asansör olarak kontrol rüyayı görende mi?",
+      "Katlar arasında aniden durduğunda bedenindeki o panik neyin heyecanı?",
+      "Bodrum katına indiğinde rüyayı görenin hangi gerçeğiyle yüzleşeceksin?"
+    ],
+    "polarities": ["zihinsel kontrol vs. bedensel duygular/derinlik"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Asansörün durduğu katta inmek; 'Şu an bu kattayım ve buradaki gerçeklikle temas kuruyorum' diyebilmek.",
+    "coOccurringSymbols": ["apartman", "düğmeler", "bodrum"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o hızlı asansörsün; uyanık hayatındaki o ani iniş çıkışları durdurup sonunda o kendi zeminine inmeyi bekliyorsun."
+  },
+  {
+    "name": "otel",
+    "nameEN": "hotel",
+    "category": "place",
+    "gestaltPerspective": "Geçiciliği, uyanık hayattaki kararsız ilişkileri, aidiyetsizlik hissini veya sahte/ödünç kimlikleri simgeler.",
+    "youAreStatement": "Sen o otelsin; odaları sürekli boşalıp dolan, rüyayı görene o ödünç, geçici sığınağı sunansın.",
+    "explorationQuestions": [
+      "Rüyayı görene ne kadar aidiyet hissettiriyorsun?",
+      "Odalarında kalan o yabancılar senin hangi kabul etmediğin yansıtılmış parçaların?",
+      "Kendi evine dönmek uyanık hayatında hangi maskeyi bırakmaktır?"
+    ],
+    "polarities": ["geçici konfor vs. ev özlemi/aidiyetsizlik"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Otel odasının geçici konforunu bırakıp kendi sarsılmaz evine (öz-desteğe) geri dönmek.",
+    "coOccurringSymbols": ["bavul", "lobi", "anahtar"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o kalabalık otelsin; uyanık hayatında artık o geçici sığınakları bırakıp kendi sarsılmaz yuvana dönmeye can atıyorsun."
+  },
+  {
+    "name": "eski ev",
+    "nameEN": "old house",
+    "category": "place",
+    "gestaltPerspective": "Çocukluk dönemi şartlanmalarını, bitmemiş işlerin saklandığı o eski aile kalıplarını simgeler.",
+    "youAreStatement": "Sen o eski evsin; duvarlarında çocukluk çığlıklarını saklayan, rüyayı görene o eski kuralları hatırlatansın.",
+    "explorationQuestions": [
+      "Odalarında dolaşan o küçük çocuk benliğine bugün ne söylemek istersin?",
+      "Hangi odanın kapısı kilitli, orada yutulmuş hangi eski sır duruyor?",
+      "Bu eski eve geri dönmek uyanık hayatındaki hangi güncel krizden kaçıştır?"
+    ],
+    "polarities": ["nostaljik güven vs. eski travmalar/sıkışmışlık"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Eski evin odalarındaki bitmemiş işleri 'Boş Sandalye' tekniğiyle bugüne getirip çözerek evi özgürce terk etmek.",
+    "coOccurringSymbols": ["çocuk", "bodrum", "eski eşyalar"],
+    "emotionalTone": ["uzuntu", "merak"],
+    "sampleInterpretation": "Sen o çocukluğunun eski evisin; artık uyanık hayatında o eski dar odalarını arkanda bırakıp kendi geniş yuvanı kuruyorsun."
+  },
+  {
+    "name": "yıkık bina",
+    "nameEN": "ruined building",
+    "category": "place",
+    "gestaltPerspective": "Çökmüş inanç sistemlerini, uyanık hayattaki büyük bir kaybın getirdiği yası veya eski kimliğin tamamen enkaza dönüşmesini yansıtır.",
+    "youAreStatement": "Sen o yıkık binasın; duvarları çatlamış, çatısı çökmüş, rüyayı görene o eski hayatının enkazını gösterensin.",
+    "explorationQuestions": [
+      "Bu enkazın altında hangi değerli parçanı unuttun?",
+      "Seni yıkan o deprem uyanık hayatında hangi sarsıcı gerçeğe karşılık geliyor?",
+      "Harabelerin arasında dolaşırken hissettiğin o hüzün bedeninde nereye yerleşiyor?"
+    ],
+    "polarities": ["eski yıkım/yas vs. enkazdan doğan yeni inşa"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Enkazın içindeki o hayati parçaları bulup sahiplenmek, yıkımı yeni bir inşa süreci için zemin olarak kabul etmek.",
+    "coOccurringSymbols": ["deprem", "enkaz", "toz"],
+    "emotionalTone": ["uzuntu", "merak"],
+    "sampleInterpretation": "Sen o çatısı çökmüş yıkık binasın; eski sahte temellerin yıkıldı ki artık kendi özgün hayatını sıfırdan inşa edebilesin."
+  },
+  {
+    "name": "saray",
+    "nameEN": "palace",
+    "category": "place",
+    "gestaltPerspective": "Topdog'un o kibirli, ulaşılmaz ve katı egemenliğini veya uyanık hayattaki sahte ihtişam maskelerini simgeler.",
+    "youAreStatement": "Sen o saraysın; yüksek sütunlarıyla, altın kapılarıyla rüyayı göreni o soğuk, devasa ve yalnız zirvesinde saklayansın.",
+    "explorationQuestions": [
+      "Saray olarak bu görkemli odalarında kimi saklıyorsun?",
+      "Koridorlarında yankılanan o yalnızlık senin uyanık hayatındaki hangi izolasyonun?",
+      "Sütunlarının o sarsılmaz mermer gövdesi bedeninde nasıl bir katılık yaratıyor?"
+    ],
+    "polarities": ["ihtişam/güç vs. yalnızlık/soğuk katılık"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Sarayın kapılarını halka açmak; uyanık hayatta mükemmel ve ulaşılmaz görünmeye çalışmaktan vazgeçmek.",
+    "coOccurringSymbols": ["taht", "taç", "mücevher"],
+    "emotionalTone": ["uzuntu", "diger"],
+    "sampleInterpretation": "Sen o görkemli ama soğuk saraysın; uyanık hayatında artık o korunaklı yalnızlık kulelerini yıkıp diğer insanlarla dürüstçe buluşuyorsun."
+  },
+  {
+    "name": "kule",
+    "nameEN": "tower",
+    "category": "place",
+    "gestaltPerspective": "Bireyin kendini dünyadan izole ettiği o entelektüel savunma kulesini simgeler.",
+    "youAreStatement": "Sen o kulesin; göğe doğru yükselen, rüyayı göreni yerdeki o gerçek duygulardan koparıp sadece yukarıdan izletensin.",
+    "explorationQuestions": [
+      "Kule olarak neden bu kadar dar ve yükseksin?",
+      "Pencerenden aşağıya baktığında yerdeki o çamurlu gerçeklikle bağın nasıl?",
+      "Kuleden aşağıya inmek uyanık hayatında hangi kırılganlığı göze almaktır?"
+    ],
+    "polarities": ["yüksek zihinsel bakış vs. bedensel duyulardan kopukluk"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Kuleden aşağıya, toprağa (bedene) inmek; her şeyi zihinle kontrol etmek yerine duyularla yaşamak.",
+    "coOccurringSymbols": ["pencere", "merdiven", "gökyüzü"],
+    "emotionalTone": ["uzuntu", "merak"],
+    "sampleInterpretation": "Sen o göğe uzanan yalnız kulesin; artık o yüksek entelektüel kaçışlarını bırakıp kendi çıplak bedensel duyumlarına geri dönüyorsun."
+  },
+  {
+    "name": "labirent",
+    "nameEN": "labyrinth",
+    "category": "place",
+    "gestaltPerspective": "Kararsızlığı, aşırı düşünmenin dolambaçlı yollarını ve doğrudan yüzleşmeden kaçınma dinamiğini yansıtır.",
+    "youAreStatement": "Sen o labirentsin; dönemeçleriyle, çıkmaz sokaklarıyla rüyayı görene o doğrudan temastan kaçacağı dolambaçlı yolları sunansın.",
+    "explorationQuestions": [
+      "Rüyayı görenin hangi hedefle temas kurmasını engelliyorsun?",
+      "Çıkmaz bir duvara tosladığında bedenindeki o yorgunluk sana ne söylüyor?",
+      "Sürekli dolanmayı bırakıp merkezinde durduğunda neyle karşılaşmaktan korkuyorsun?"
+    ],
+    "polarities": ["dolambaçlı zihin/kaçış vs. doğrudan yüzleşme/merkez"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Labirentin içinde dönüp durmayı bırakıp durmak; 'Şu an sıkıştım ve buradayım' diyerek o anki çaresizlikle temas kurmak.",
+    "coOccurringSymbols": ["duvar", "pusula", "canavar"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o karmaşık labirentsin; uyanık hayatında artık o dolambaçlı mazeretleri bırakıp o can alıcı gerçekle doğrudan yüzleşiyorsun."
+  },
+  {
+    "name": "tiyatro",
+    "nameEN": "theater",
+    "category": "place",
+    "gestaltPerspective": "Hayat sahnesini, bireyin takındığı sosyal maskeleri ve uyanık hayattaki performans kaygısını simgeler.",
+    "youAreStatement": "Sen o tiyatrosun; sahnesiyle, localarıyla rüyayı görenin o uyanık hayatta oynadığı tüm sahte rolleri barındıransın.",
+    "explorationQuestions": [
+      "Tiyatro olarak rüyayı görene hangi rolü dayatıyorsun?",
+      "Sahneye çıktığında o spot ışıkları altında teninde ne tür bir heyecan hissediyorsun?",
+      "Seyircilerin o bakışları senin içindeki hangi sesin yansıması?"
+    ],
+    "polarities": ["sahne maskeleri vs. perde arkasındaki otantiklik"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Rol yapmayı bırakıp sahneden inmek; uyanık hayatta başkalarının beklentilerini karşılamak zorunda olmadığını ilan etmek.",
+    "coOccurringSymbols": ["sahne", "seyirci", "maske"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o alkış bekleyen tiyatro sahnesisin; artık uyanık hayatında o yapay rolleri bırakıp sadece kendi otantik gerçeğini yaşıyorsun."
+  },
+  {
+    "name": "pazar yeri",
+    "nameEN": "marketplace",
+    "category": "place",
+    "gestaltPerspective": "Çevresel uyaranların yoğunluğunu, sosyal alışverişleri veya kalabalıkta kaybolma durumunu simgeler.",
+    "youAreStatement": "Sen o pazar yerisin; seslerin, renklerin birbirine karıştığı, rüyayı görene o gürültülü insan kalabalığında eriten yerdesin.",
+    "explorationQuestions": [
+      "Pazar yeri olarak rüyayı görenin hangi ihtiyacını aramasına rehberlik ediyorsun?",
+      "Bu gürültülü kalabalık bedeninde hangi kargaşayı tetikliyor?",
+      "Satıcıların bağrışmaları içindeki hangi çatışan seslerin yansıması?"
+    ],
+    "polarities": ["yoğun temas vs. kaos/kalabalıkta erime"],
+    "contactDynamic": "confluence",
+    "integrationHint": "Kalabalığın içinde kendi beden sınırlarını, nefesini hissederek durmak; pazarın gürültüsünden kendi özgün ihtiyacını seçip ayırmak.",
+    "coOccurringSymbols": ["kalabalık", "tezgah", "meyve"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o gürültülü pazar yerisin; uyanık hayatındaki o dış dünyadaki kargaşayı susturup kendi derin, sessiz ihtiyacını buluyorsun."
+  },
+  {
+    "name": "anahtar",
+    "nameEN": "key",
+    "category": "object",
+    "gestaltPerspective": "Bireyin kendi kilitli parçalarını açma gücünü (öz-destek) ve çözümlerini simgeler.",
+    "youAreStatement": "Sen o anahtarsın; metal, kıvrımlı, her kilitli kapıyı açacak o saklı gücü ve çözümü kendinde barındıransın.",
+    "explorationQuestions": [
+      "Hangi kilitli sandığı açmak için şekillendirildin?",
+      "Rüyayı gören kişi seni elinde tuttuğunda nasıl bir güç hissediyor?",
+      "Seni uyanık hayatında nereye gizledin de kendi çözümlerini aramaktan vazgeçiyorsun?"
+    ],
+    "polarities": ["çözüm/güç vs. kayıp/kilitli kalma"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Anahtarın o gücünü bedeninde hissetmek; uyanık hayatta başkalarından çözüm beklemeyi bırakıp kendi kararlarını almak.",
+    "coOccurringSymbols": ["kilit", "kapı", "sandık"],
+    "emotionalTone": ["merak", "huzur"],
+    "sampleInterpretation": "Sen o saklı duran anahtarsın; uyanık hayatındaki o kilitli kapılarını açacak o bilge çözüme zaten sahipsin."
+  },
+  {
+    "name": "kilit",
+    "nameEN": "lock",
+    "category": "object",
+    "gestaltPerspective": "Bastırılmış anıları, konulan katı engelleri ve uyanık hayattaki ulaşılamazlık savunmalarını simgeler.",
+    "youAreStatement": "Sen o kilitsin; paslı, sağlam, rüyayı görenin o en gizli, en yaralı parçalarını saklamak için kapalı duransın.",
+    "explorationQuestions": [
+      "Ne zamandır paslı duruyorsun?",
+      "Birisi seni zorla kırmaya çalıştığında nasıl bir direnç hissediyorsun?",
+      "Hangi sırrı saklamak için bu kadar katılaştın?"
+    ],
+    "polarities": ["koruma/güvenlik vs. tutsaklık"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Kilidin koruyucu işlevini anlamak; uyanık hayatta artık o aşırı korunma kalıplarını esnetip temas kurmayı denemek.",
+    "coOccurringSymbols": ["anahtar", "kapı", "kelepçe"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o paslı kilitsin; artık o eski incinme korkularını bırakıp kendini dünyaya açmanın güvenli yollarını keşfediyorsun."
+  },
+  {
+    "name": "ayna",
+    "nameEN": "mirror",
+    "category": "object",
+    "gestaltPerspective": "Yansıtılan benlik parçalarını, kişinin kendi dış görüntüsüyle olan ilişkisini simgeler.",
+    "youAreStatement": "Sen o aynasın; yüzeyine düşen her şeyi dürüstçe gösteren, rüyayı göreni kendi çıplak gerçeğiyle karşı karşıya getirensin.",
+    "explorationQuestions": [
+      "Yüzeyinde nasıl bir görüntü yansıtıyorsun?",
+      "Tozlu veya kırık mısın?",
+      "Sana baktığında hissettiğin o şok bedeninin neresinde bir gerilim yaratıyor?"
+    ],
+    "polarities": ["dürüst yüzleşme vs. sahte maskeler"],
+    "contactDynamic": "projection",
+    "integrationHint": "Aynadaki o 'yabancı' görüntüyü 'Ben oyum' diyerek kendi benliğine geri almak ve entegre etmek.",
+    "coOccurringSymbols": ["yüz", "maske", "cam kırıkları"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o dürüst aynasın; uyanık hayatında artık o sosyal maskelerini bırakıp kendi çıplak ve otantik yüzünle buluşuyorsun."
+  },
+  {
+    "name": "saat",
+    "nameEN": "clock",
+    "category": "object",
+    "gestaltPerspective": "Topdog'un kurallarla kurduğu o baskıcı egemenliğini ve zaman kaygısını simgeler.",
+    "youAreStatement": "Sen o saatsin; tik-taklarıyla zamanı bölen, rüyayı görene o sürekli geç kalmışlık kaygısını dayatansın.",
+    "explorationQuestions": [
+      "Akrebin ve yelkovanın çok mu hızlı dönüyor?",
+      "Rüyayı görene o zaman sınırlarını dayatırken kendini nasıl bir kontrol çılgını olarak görüyorsun?",
+      "Durduğunda bedeninde hissettiğin o zamansız sessizlik ne söylüyor?"
+    ],
+    "polarities": ["zaman baskısı vs. zamansız dinginlik"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Saatin o baskıcı sesini susturmak; uyanık hayatta acele etmeyi bırakıp nehri kendi akışında bırakmak.",
+    "coOccurringSymbols": ["tren", "geç kalmak", "zil"],
+    "emotionalTone": ["endise", "diger"],
+    "sampleInterpretation": "Sen o amansız çalışan saatsin; artık uyanık hayatında o yapay koşturmaları bırakıp kendi doğal ritminde yürüyorsun."
+  },
+  {
+    "name": "telefon",
+    "nameEN": "phone",
+    "category": "object",
+    "gestaltPerspective": "Çevreyle kurulan o temas girişimlerini veya uyanık hayattaki iletişim engellerini simgeler.",
+    "youAreStatement": "Sen o telefonsun; çalan ama açılmayan, sesleri birbirine ulaştırmaya çalışan o kırılgan temas köprüsüsün.",
+    "explorationQuestions": [
+      "Çaldığında uyanık hayatından kimin sesini ulaştırmak istiyorsun?",
+      "Hatlardaki o parazitler senin hangi doğrudan temas kurma korkunu gizliyor?",
+      "Telefonu kapattığında bedeninde nasıl bir yalnızlık hissediyorsun?"
+    ],
+    "polarities": ["doğrudan iletişim vs. parazit/iletişimsizlik"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Telefondaki o sesle dürüstçe yüzleşmek; uyanık hayatta ertelediğin o konuşmayı doğrudan gerçekleştirmek.",
+    "coOccurringSymbols": ["ses", "numara", "karanlık oda"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o ısrarla çalan telefonsun; artık uyanık hayatında o dolaylı mazeretleri bırakıp söylemek istediğini doğrudan haykırıyorsun."
+  },
+  {
+    "name": "mektup",
+    "nameEN": "letter",
+    "category": "object",
+    "gestaltPerspective": "Bastırılmış, doğrudan söylenmemiş duyguları veya geçmişten gelen uyanışları simgeler.",
+    "youAreStatement": "Sen o mektupsun; üzerindeki mürekkeple rüyayı görenin o en gizli, en dürüst kelimelerini saklayan kağıtsın.",
+    "explorationQuestions": [
+      "Kime yazıldın, içinde hangi saklı çığlığı barındırıyorsun?",
+      "Okunmadan yırtıldığında bedeninde nasıl bir incinme yaratıyor?",
+      "Göndericisi kim, o kişinin rüyayı görenden neyi duymaya ihtiyacı var?"
+    ],
+    "polarities": ["itiraf/dürüstlük vs. gizleme/yırtıp atma"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Mektubun içindeki kelimeleri 'Boş Sandalye'de o muhataba doğrudan haykırmak ve bitmemiş işi tamamlamak.",
+    "coOccurringSymbols": ["kalem", "posta kutusu", "eski ev"],
+    "emotionalTone": ["uzuntu", "merak"],
+    "sampleInterpretation": "Sen o dürüstçe yazılmış mektupsun; uyanık hayatında artık o kelimelerini içine saklamayı bırakıp dünyaya gerçeğini yazıyorsun."
+  },
+  {
+    "name": "kitap",
+    "nameEN": "book",
+    "category": "object",
+    "gestaltPerspective": "Rüyayı görenin ahlaki kurallarını veya duygulardan kaçıp sığındığı entelektüel dünyasını simgeler.",
+    "youAreStatement": "Sen o kitapsın; sayfalarında rüyayı görenin o 'nasıl yaşaması gerektiğine' dair kuralları barındıransın.",
+    "explorationQuestions": [
+      "Şu an kapalı mısın, rüyayı görenin o gerçeği okumasına izin veriyor musun?",
+      "Sayfalarındaki o katı kuralı uyanık hayatında bugün hala kim uyguluyor?",
+      "Sayfalarını boş gördüğünde göğüs kafesinde nasıl bir özgürlük hissediyorsun?"
+    ],
+    "polarities": ["yazılı kurallar vs. boş sayfa/yaratıcı özgürlük"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Kitabın o katı kurallarını sorgulamak; o kalın kitabı kapatıp kendi hayat hikayeni her an yeniden yazmaya başlamak.",
+    "coOccurringSymbols": ["okul", "kütüphane", "gözlük"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o sayfaları henüz yazılmamış kitapsın; uyanık hayatında başkalarının yazdığı o eski rolleri bırakıp kendi hikayeni yaşıyorsun."
+  },
+  {
+    "name": "bıçak",
+    "nameEN": "knife",
+    "category": "object",
+    "gestaltPerspective": "Bireyin sınır keskinliğini, sağlıklı saldırganlığını ya da kendine doğrulttuğu öfkeyi simgeler.",
+    "youAreStatement": "Sen o bıçaksın; keskin, her şeyi ikiye bölen, sınır çizen ama yanlış kullanılırsa kendini yaralayansın.",
+    "explorationQuestions": [
+      "Kime doğrultuldun, kime karşı o sağlıklı keskinliğini gösteremiyorsun?",
+      "Kendi bedenini yaraladığında o acı senin kime söyleyemediğin öfke?",
+      "Meyve soymak gibi besleyici bir işlevin varken neden sadece bir tehdit aracı olarak duruyorsun?"
+    ],
+    "polarities": ["sınır çizen güç vs. yok edici tehdit"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Bıçağın o keskin, net ve güçlü sınır çizme enerjisini sahiplenmek; uyanık hayatta 'hayır' diyerek kendi alanını korumak.",
+    "coOccurringSymbols": ["kan", "el", "canavar"],
+    "emotionalTone": ["endise", "diger"],
+    "sampleInterpretation": "Sen o keskin bıçaksın; uyanık hayatında artık o öfkeni kendine çevirmeyi bırakıp kendi sağlıklı sınırlarını çiziyorsun."
+  },
+  {
+    "name": "silah",
+    "nameEN": "gun",
+    "category": "object",
+    "gestaltPerspective": "Yansıtılmış öfkeyi, uyanık hayattaki savunmasızlık korkusunu veya yıkıcı kontrol arzusunu yansıtır.",
+    "youAreStatement": "Sen o silahsın; tetiğe basıldığında ölümcül gücü fırlatan, rüyayı görenin o en vahşi, en bastırılmış öfkesisin.",
+    "explorationQuestions": [
+      "Kime doğruldun, kime karşı o büyük isyanı fırlatmak istiyorsun?",
+      "Rüyayı gören kişi seni elinde tuttuğunda o gücün altında hangi çaresizliği gizliyor?",
+      "Ateş almadığında tetiğin o sıkışmışlığı bedeninin neresinde kilitli kalıyor?"
+    ],
+    "polarities": ["yıkıcı güç vs. çaresiz korku"],
+    "contactDynamic": "projection",
+    "integrationHint": "Silahın o güçlü enerjisini yok etmek için değil, hayatta kalma gücünü (öz-desteği) korumak için sahiplenmek.",
+    "coOccurringSymbols": ["kurşun", "düşman", "polis"],
+    "emotionalTone": ["endise", "diger"],
+    "sampleInterpretation": "Sen o patlamaya hazır silahsın; uyanık hayatında artık o bastırılmış öfkeni bir tehdit olarak değil, sağlıklı bir duruş olarak yaşıyorsun."
+  },
+  {
+    "name": "para",
+    "nameEN": "money",
+    "category": "object",
+    "gestaltPerspective": "Bireyin kendi değerlilik hissini, uyanık hayattaki kaynaklarını veya sahte güvenlik çabalarını simgeler.",
+    "youAreStatement": "Sen o parasın; cepleri dolduran, uyanık hayatta gücü ve değeri simgeleyen, rüyayı görenin o değerlilik arayışısın.",
+    "explorationQuestions": [
+      "Rüyayı görenin elinde çok mu azsın?",
+      "Kağıt paraların o hışırtısı teninde nasıl bir sahte güven yaratıyor?",
+      "Satın alamayacağın o tek otantik şey uyanık hayatında nerede gizli?"
+    ],
+    "polarities": ["içsel değer/zenginlik vs. sahte değer/yoksulluk"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Parayı dışsal bir güç olarak değil, kendi içsel değerlerinin, yaratıcı yeteneklerinin bir yansıması olarak sahiplenmek.",
+    "coOccurringSymbols": ["cüzdan", "hırsız", "pazar yeri"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o paha biçilmez hazinesin; uyanık hayatındaki o sahte zenginlik maskelerini bırakıp kendi içsel değerini kucaklıyorsun."
+  },
+  {
+    "name": "mücevher",
+    "nameEN": "jewelry",
+    "category": "object",
+    "gestaltPerspective": "Rüyayı görenin en kıymetli, otantik benlik parçalarını, gizli yeteneklerini veya statü maskelerini simgeler.",
+    "youAreStatement": "Sen o mücevhersin; toprağın altında yıllarca saklanmış, nihayet parıldayan, rüyayı görenin o saf değerinin kendisisin.",
+    "explorationQuestions": [
+      "Boyunda asılı bir maske misin, yoksa kalbinde parlayan bir öz mü?",
+      "Senden yayılan o ışıltı bedeninde nasıl bir canlılık uyandırıyor?",
+      "Çalınmaktan korktuğun o an uyanık hayatındaki hangi sınır ihlalini simgeliyor?"
+    ],
+    "polarities": ["saf içsel değer vs. gösterişli maske"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Mücevherin o parıltısını ve değerini kendi kalbinde hissetmek; uyanık hayatta onaylanma aramayı bırakıp kendi benzersizliğini yaşamak.",
+    "coOccurringSymbols": ["sandık", "altın", "hırsız"],
+    "emotionalTone": ["merak", "endise"],
+    "sampleInterpretation": "Sen o parıldayan mücevhersin; uyanık hayatında artık o sahte onayları bırakıp kendi içsel benzersizliğini parlatıyorsun."
+  },
+  {
+    "name": "taç",
+    "nameEN": "crown",
+    "category": "object",
+    "gestaltPerspective": "Topdog'un o kibirli, yargılayıcı ve kusursuz egemenliğini, statü maskelerini simgeler.",
+    "youAreStatement": "Sen o taçsın; başın en üstünde duran, rüyayı görene o kusursuz, otoriter ve yalnız hükümdar rolünü dayatansın.",
+    "explorationQuestions": [
+      "Rüyayı görenin başında ne kadar ağır bir yük yaratıyorsun?",
+      "Seni taşırken hissettiği o boyun ağrısı uyanık hayatında hangi sorumlulukların kaslardaki kasılması?",
+      "Başından düşüp kırıldığında o hükümdar rolünden kurtulmanın nasıl bir hafifliği var?"
+    ],
+    "polarities": ["otoriter kontrol vs. sıradanlık/hata yapma"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Tacı başından çıkarıp masaya bırakmak; uyanık hayattaki o aşırı sorumluluk alma, kontrol etme saplantısını serbest bırakmak.",
+    "coOccurringSymbols": ["taht", "saray", "mücevher"],
+    "emotionalTone": ["uzuntu", "diger"],
+    "sampleInterpretation": "Sen o ağır altın taçsın; uyanık hayatında her şeyi yönetmeye çalışmaktan yorulmuş o bedenini artık serbest bırakıyorsun."
+  },
+  {
+    "name": "maske",
+    "nameEN": "mask",
+    "category": "object",
+    "gestaltPerspective": "Bireyin sosyal ortamlarda takındığı sahte kimliği, otantik benliğini gizleme çabasını simgeler.",
+    "youAreStatement": "Sen o maskesin; rüyayı görenin o çıplak ve otantik gerçeğini korumak veya gizlemek için taktığın o yapay yüzsün.",
+    "explorationQuestions": [
+      "Ne kadar güler yüzlü, ne kadar donuksun, arkanda hangi acıyı gizliyorsun?",
+      "Yüzden sökülüp atıldığında teninde hissettiğin o taze hava nasıl bir uyanış yaratıyor?",
+      "Kimi memnun etmek için bu sahte ifadeyi takınmak zorundasın?"
+    ],
+    "polarities": ["sosyal maske/uyum vs. çıplak otantiklik"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Maskeyi yüzünden dürüstçe söküp atmak; uyanık hayatta mükemmel görünmek yerine kusurlu ama gerçek olmayı göze almak.",
+    "coOccurringSymbols": ["ayna", "tiyatro", "palyaço"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o yapay nezaket maskesisin; artık uyanık hayatında o sahte gülüşleri bırakıp kendi dürüst acını ve öfkeni haykırıyorsun."
+  },
+  {
+    "name": "ip",
+    "nameEN": "rope",
+    "category": "object",
+    "gestaltPerspective": "Bireyi bağlayan meli-malı kurallarını, confluence bağımlılığını veya uyanık hayattaki kurtuluş halatını simgeler.",
+    "youAreStatement": "Sen o ipsin; sıkıca bağlayan, boğan ama doğru kullanılırsa o derin uçurumdan yukarıya çeken bağsın.",
+    "explorationQuestions": [
+      "Rüyayı görenin ellerini ve ayaklarını neden bu kadar sıkı bağladın?",
+      "Seni bağlayan o ipin diğer ucu uyanık hayatında kime ait?",
+      "Kesilip koptuğunda o serbest kalan bedeninde nasıl bir hafiflik uyanıyor?"
+    ],
+    "polarities": ["boğucu bağımlılık vs. kurtuluş bağı"],
+    "contactDynamic": "confluence",
+    "integrationHint": "İpi kendi elleriyle kesmek; uyanık hayatta seni bağımlı kılan o zehirli ilişkileri koparıp kendi ayaklarının üzerinde durmak.",
+    "coOccurringSymbols": ["zincir", "kelepçe", "uçurum"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o boğucu ipsin; uyanık hayatında artık o başkalarına bağımlı kalma bağlarını koparıp kendi özgürlüğünü ilan ediyorsun."
+  },
+  {
+    "name": "zincir",
+    "nameEN": "chain",
+    "category": "object",
+    "gestaltPerspective": "Kuşaklar boyu aktarılan travmaları, aşılması zor katı kuralları simgeler.",
+    "youAreStatement": "Sen o demir zincirsin; ağır, paslı, halkalarıyla rüyayı görene geçmişin o eski hapishanesine sabitleyensin.",
+    "explorationQuestions": [
+      "Rüyayı görene hangi eski kuralı, hangi bitmemiş aile yasasını taşıtıyorsun?",
+      "Halkalarının o ağır demir hissi bedeninde hangi yorgunluğu yaratıyor?",
+      "Hangi zayıf halkanı kırarak bu esaretten kurtulacaksın?"
+    ],
+    "polarities": ["ağır tutsaklık vs. güçlü bağlantı"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Zinciri kırıp demir halkaların ağırlığını yere bırakmak; uyanık hayattaki o geçmiş yüklerini dürüstçe reddetmek.",
+    "coOccurringSymbols": ["ip", "hapishane", "kilit"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o ağır demir zincirsin; uyanık hayatında artık o geçmişten devraldığın eski yükleri yere bırakıp kendi hafifliğini yaşıyorsun."
+  },
+  {
+    "name": "bavul",
+    "nameEN": "suitcase",
+    "category": "object",
+    "gestaltPerspective": "Bireyin geçmişten taşıdığı bitmemiş işlerin yükünü veya yeni bir yaşama geçiş hazırlığını simgeler.",
+    "youAreStatement": "Sen o bavulsun; içinde rüyayı görenin o eski anılarını, taşınması zor yüklerini ve umutlarını saklayansın.",
+    "explorationQuestions": [
+      "İçindeki o gereksiz yükler neler, hafiflemek için neyi çöpe fırlatman gerekiyor?",
+      "Rüyayı gören kişi seni taşırken o kollarında hissettiği yorgunluk neyin feryadı?",
+      "Seni açıp içindeki o değerli otantik parçayı uyanık hayatına dahil etmeye hazır mısın?"
+    ],
+    "polarities": ["geçmişin ağır yükleri vs. yeni yolculuk/hafiflik"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Bavulu açıp içindekileri çiğneyip hazmetme sürecinden geçirmek.",
+    "coOccurringSymbols": ["tren", "istasyon", "anahtar"],
+    "emotionalTone": ["uzuntu", "merak"],
+    "sampleInterpretation": "Sen o tıka basa dolu bavulsun; artık uyanık hayatında o geçmişten taşıdığın eski yükleri yere boşaltıp hafifliyorsun."
+  },
+  {
+    "name": "araba",
+    "nameEN": "car",
+    "category": "object",
+    "gestaltPerspective": "Bireyin yaşam yolculuğundaki o hareket kabiliyetini, enerjisini, kontrol arzusunu veya uyanık hayattaki yönelimini simgeler.",
+    "youAreStatement": "Sen o arabasın; hızla yol alan, rüyayı görene o gitmek istediği hedefe taşıyan ama bazen de kontrolü kaybedensin.",
+    "explorationQuestions": [
+      "Direksiyonda kim var, uyanık hayatını kimin beklentileri yönetiyor?",
+      "Frenlerin tutmadığında göğüs kafesinde hissettiğin o panik hangi kontrol kaybı?",
+      "Yolun neresindesin, o ezilen asfalt senin hakkında ne hissediyor?"
+    ],
+    "polarities": ["hızlı kontrol vs. kaza/durma"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Arabayı yavaşlatmak; direksiyona kendi otantik iradenle oturup nereye gitmek istediğine dürüstçe karar vermek.",
+    "coOccurringSymbols": ["yol", "direksiyon", "fren"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o kontrolü kaybeden arabasın; uyanık hayatında artık o çılgınca hızını yavaşlatıp kendi sakin yolunu çiziyorsun."
+  },
+  {
+    "name": "gemi",
+    "nameEN": "ship",
+    "category": "object",
+    "gestaltPerspective": "Duygusal dalgalarla kurulan o kolektif yaşam yolculuğunu veya sulara karşı direniş gücünü simgeler.",
+    "youAreStatement": "Sen o gemisin; büyük gövdenle dalgalara göğüs geren, rüyayı görene o duygusal okyanusta güvenli bir alan sunansın.",
+    "explorationQuestions": [
+      "Gövden sağlam mı, yoksa içeriye su alıyor musun?",
+      "Dümeninde kim duruyor, uyanık hayatında nereye yelken açmak istiyorsun?",
+      "Limana sığındığında o sarsılmaz toprakla temas kurmak gövdede neyi rahatlatıyor?"
+    ],
+    "polarities": ["açık deniz/macera vs. güvenli liman/durağanlık"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Fırtınaya direnmeyi bırakıp dalgaların ritmiyle süzülmeyi öğrenmek, duygusal akışla bütünleşmek.",
+    "coOccurringSymbols": ["deniz", "liman", "fırtına"],
+    "emotionalTone": ["merak", "huzur"],
+    "sampleInterpretation": "Sen o dalgalara meydan okuyan gemisin; artık uyanık hayatının o fırtınalı sularında kendi sarsılmaz rotanı çiziyorsun."
+  },
+  {
+    "name": "uçak",
+    "nameEN": "airplane",
+    "category": "object",
+    "gestaltPerspective": "Zihinsel vizyonun en yüksek noktasını veya yerdeki bedensel gerçeklikten kaçışı simgeler.",
+    "youAreStatement": "Sen o uçaksın; bulutların üzerinde süzülen, rüyayı görene o yerdeki küçük dünyadan tamamen koparıp yükseklere taşıyansın.",
+    "explorationQuestions": [
+      "Pilot koltuğunda kim oturuyor, uçağı uçuran o içsel irade kime ait?",
+      "Türbülansa girdiğinde o sarsıntı bedeninde hangi kontrol kaybı korkusunu uyandırıyor?",
+      "Yere iniş yapmak senin için uyanık hayatında hangi gerçekle yüzleşmektir?"
+    ],
+    "polarities": ["yüksek vizyon vs. yere basamama/çakılma"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Güvenle yere iniş yapmak; uyanık hayattaki o yüksek hayalleri bedensel gerçeklikle buluşturmak.",
+    "coOccurringSymbols": ["bulut", "pilot", "türbülans"],
+    "emotionalTone": ["merak", "endise"],
+    "sampleInterpretation": "Sen o göklerde süzülen uçaksın; artık o yüksek zihinsel kaçışlarını bırakıp kendi çıplak gerçeğine yumuşakça iniyorsun."
+  },
+  {
+    "name": "tren",
+    "nameEN": "train",
+    "category": "object",
+    "gestaltPerspective": "Rayları çizilmiş o kaçınılmaz yaşam yolculuğunu, sosyal düzene uyum sağlama çabasını simgeler.",
+    "youAreStatement": "Sen o trensin; rayların üzerinde kararlılıkla giden, rüyayı görene o çizilmiş rotayı dayatan o gürültülü devasa demir kütlesisin.",
+    "explorationQuestions": [
+      "Raylarından çıkıp kendi özgür yolunu çizmek uyanık hayatında neyi göze almaktır?",
+      "İstasyonu kaçıran rüyayı görene arkandan bakarken ne söylemek istersin?",
+      "Rayların o sarsılmaz kararlılığı beden kaslarında nasıl bir gerilim yaratıyor?"
+    ],
+    "polarities": ["güvenli hazır rota vs. özgürlük/raydan çıkma"],
+    "contactDynamic": "introjection",
+    "integrationHint": "Rayları terk etmeyi göze almak; uyanık hayatta sana çizilen o hazır yaşam haritalarını yakıp kendi özgün patikanı açmak.",
+    "coOccurringSymbols": ["raylar", "istasyon", "bavul"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o raylar üstünde giden trensin; uyanık hayatında artık o hazır yolları bırakıp kendi özgür yönünü çiziyorsun."
+  },
+  {
+    "name": "mum",
+    "nameEN": "candle",
+    "category": "object",
+    "gestaltPerspective": "Bireyin içindeki o kırılgan ama sönmeyen yaşam kıvılcımını veya kendini feda etme hallerini simgeler.",
+    "youAreStatement": "Sen o mumsun; yavaşça eriyen, karanlığı yumuşakça aydınlatan, kendi bedenini tüketerek ışık saçansın.",
+    "explorationQuestions": [
+      "Ne kadar eriyip tükendin, uyanık hayatında kimleri aydınlatmak için kendini feda ediyorsun?",
+      "Alevinin o titrek ışığı altında rüyayı görenin hangi gizli köşesini aydınlattın?",
+      "Eriyen balmumunun tenindeki o sıcak dokunuşu bedeninde neyi uyandırıyor?"
+    ],
+    "polarities": ["kendini feda etme vs. yumuşak farkındalık"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Kendini başkaları için feda etmeyi durdurmak, kendi alevini kendi sınırlarını korumak için kullanmak.",
+    "coOccurringSymbols": ["alev", "karanlık", "balmumu"],
+    "emotionalTone": ["uzuntu", "huzur"],
+    "sampleInterpretation": "Sen o sessizce eriyen mumsun; uyanık hayatında artık başkaları için kendini tüketmeyi bırakıp sadece kendi hayatını aydınlatıyorsun."
+  },
+  {
+    "name": "fotoğraf",
+    "nameEN": "photograph",
+    "category": "object",
+    "gestaltPerspective": "Bitmemiş işlerin dondurulmuş o eski anılarını, geçmişe sıkışmışlık hissini simgeler.",
+    "youAreStatement": "Sen o eski fotoğrafsın; bir anı donduran, zamanın akışına direnen, rüyayı görene o geçmişin soluk yüzlerini hatırlatansın.",
+    "explorationQuestions": [
+      "Fotoğraf olarak üzerindeki o dondurulmuş sahnede hangi bitmemiş ilişkiyi saklıyorsun?",
+      "Fotoğraftaki o gülen yüzün arkasında saklanan dilsiz gerçeğin ne?",
+      "Fotoğrafın yırtıldığında o dondurulmuş geçmişin serbest kalması bedeninde nasıl bir uyanış yaratıyor?"
+    ],
+    "polarities": ["dondurulmuş geçmiş vs. akıp giden şimdiki an"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Fotoğraftaki o karakterle 'Boş Sandalye' tekniğiyle konuşup o dondurulmuş enerjiyi şimdiki ana serbest bırakmak.",
+    "coOccurringSymbols": ["çerçeve", "albüm", "eski ev"],
+    "emotionalTone": ["uzuntu", "merak"],
+    "sampleInterpretation": "Sen o dondurulmuş eski fotoğrafsın; artık o geçmişte kalan anılarını serbest bırakıp bugünün canlılığıyla temas kuruyorsun."
+  },
+  {
+    "name": "pusula",
+    "nameEN": "compass",
+    "category": "object",
+    "gestaltPerspective": "Bireyin uyanık hayattaki o içsel organismik yön bulma yeteneğini veya rehberliğini simgeler.",
+    "youAreStatement": "Sen o pusulasın; ibresi sürekli o manyetik kuzeyi (otantik benliği) gösteren, rüyayı görene o kendi dürüst yönünü hatırlatansın.",
+    "explorationQuestions": [
+      "İbren delice dönüyor mu, yoksa sabit ve kararlı mı?",
+      "Rüyayı gören kişi senin yönüne güveniyor mu?",
+      "Pusulanın camı kırıldığında içindeki o sarsılmaz ibre bedeninde nereye dokunuyor?"
+    ],
+    "polarities": ["içsel dürüst yön vs. dışsal kafa karışıklığı"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Dışsal yönlendirmeleri bırakıp pusulanın ibresi gibi kendi içsel dürüst ihtiyaçlarına güvenmek.",
+    "coOccurringSymbols": ["harita", "yol", "sis"],
+    "emotionalTone": ["huzur", "merak"],
+    "sampleInterpretation": "Sen o sarsılmaz içsel pusulasın; uyanık hayatında ne kadar kaybolmuş hissedersen hisset, ibren her zaman o kendi özgün gerçeğini gösteriyor."
+  },
+  {
+    "name": "sandık",
+    "nameEN": "chest",
+    "category": "object",
+    "gestaltPerspective": "Bastırılmış çocukluk anılarını, kilitli tutulan gölge potansiyelleri veya uyanık hayatta saklanan sırları simgeler.",
+    "youAreStatement": "Sen o sandıksın; ağır ahşap gövdenle tozlu köşelerde duran, rüyayı görenin o uyanık hayatta açmaya cesaret edemediği hazinesisin.",
+    "explorationQuestions": [
+      "Sandık olarak içinde neyi kilitli tutuyorsun?",
+      "Kilidinin açıldığını gördüğünde teninde nasıl bir hafifleme/panik hissediyorsun?",
+      "İçindeki o eski kıyafetler senin hangi geçmiş kimlik parçaların?"
+    ],
+    "polarities": ["kilitli sırlar vs. açığa çıkan hazineler"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Sandığı dürüstçe açmak; uyanık hayatta sakladığın o eski duygusal yaraları kucaklayıp bugünün ışığıyla bütünleştirmek.",
+    "coOccurringSymbols": ["kilit", "anahtar", "çatı katı"],
+    "emotionalTone": ["merak", "endise"],
+    "sampleInterpretation": "Sen o kilitli duran eski sandıksın; artık o tozlu köşelerindeki sırlar dökülsün ki kendi içindeki o paha biçilmez değerleri sahiplenebilesin."
+  },
+  {
+    "name": "kalkan",
+    "nameEN": "shield",
+    "category": "object",
+    "gestaltPerspective": "Bireyin aşırı katılaşmış savunma mekanizmalarını, uyanık hayattaki kırılganlık korkusunu simgeler.",
+    "youAreStatement": "Sen o kalkansın; metal, sert, gelen her türlü darbeyi engelleyen, rüyayı görenin o aşırı korumacı sınırısın.",
+    "explorationQuestions": [
+      "Kalkan olarak kimi dışarıda tutuyorsun?",
+      "Seni taşırken kollarında biriken o yorgunluk neyin feryadı?",
+      "Arkanda sakladığın o kırılgan çocuk parçanın ne kadar yaralı olduğunu kime göstermek istemiyorsun?"
+    ],
+    "polarities": ["aşırı korunma vs. savunmasızlık/temas"],
+    "contactDynamic": "desensitization",
+    "integrationHint": "Kalkanı yavaşça yere bırakmak; uyanık hayatta savunmasız kalmanın, dürüstçe incinebilir olmanın o derin gücünü deneyimlemek.",
+    "coOccurringSymbols": ["bıçak", "silah", "canavar"],
+    "emotionalTone": ["endise", "uzuntu"],
+    "sampleInterpretation": "Sen o aşılmaz metal kalkansın; artık uyanık hayatında o katı savunmalarını bırakıp dünyaya dürüstçe kalbini açıyorsun."
+  },
+  {
+    "name": "bardak",
+    "nameEN": "cup",
+    "category": "object",
+    "gestaltPerspective": "Bireyin alıcılığını, uyanık hayatta ihtiyaç duyduğu o duygusal besini veya sınırlarının durumunu simgeler.",
+    "youAreStatement": "Sen o bardaksın; içindeki o suyu (duyguları) taşıyan, rüyayı görenin o temas kurarak doldurmak ve boşaltmak istediği kabısın.",
+    "explorationQuestions": [
+      "Bardak olarak dolu musun yoksa tamamen boş mu?",
+      "Çatlak mısın, içindeki o duyguları dışarıya mı sızdırıyorsun?",
+      "Bardaktan o suyu yudumlarken bedeninde nasıl bir doymuşluk hissediyorsun?"
+    ],
+    "polarities": ["doluluk/bereket vs. boşluk/çatlak/sızıntı"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Bardağın o suyu tutma ve bırakma işlevini sahiplenmek; uyanık hayatta ihtiyaç duyduğun duygusal yakınlığı dürüstçe talep etmek.",
+    "coOccurringSymbols": ["su", "masa", "sürahi"],
+    "emotionalTone": ["huzur", "uzuntu"],
+    "sampleInterpretation": "Sen o içi su dolu cam bardaksın; artık uyanık hayatında o duygusal susuzluğunu dürüstçe kabul edip kendini o can cana temasla dolduruyorsun."
+  },
+  {
+    "name": "yılan",
+    "nameEN": "snake",
+    "category": "creature",
+    "gestaltPerspective": "Yansıtılmış şifayı, cinsel enerjiyi, dönüşüm gücünü veya uyanık hayattaki sinsi tehdit yansıtmalarını simgeler.",
+    "youAreStatement": "Sen o yılansın; sessizce sürünen, deri değiştiren, o zehirli ve şifalı gücü dişlerinde saklayansın.",
+    "explorationQuestions": [
+      "Bu yılan olarak kime tıslıyor, kimi ısırmak istiyorsun?",
+      "Derini değiştirirken o eski bedeninden vazgeçmek ne hissettiriyor?",
+      "Rüyayı gören senden kaçarken o bastırılmış hayati gücünü nasıl yansıtıyorsun?"
+    ],
+    "polarities": ["sinsi zehir vs. şifalı dönüşüm/cinsel canlılık"],
+    "contactDynamic": "projection",
+    "integrationHint": "Yılanın o kıvrak hareketlerini ve deri değiştirme gücünü bedeninde hissetmek; uyanık hayattaki eski kimlikleri bırakmak.",
+    "coOccurringSymbols": ["toprak", "canavar", "ayna"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o deri değiştiren kadim yılansın; uyanık hayatında artık o eski dar kalıplarından sıyrılıp kendi şifalı gücünle yeniden doğuyorsun."
+  },
+  {
+    "name": "köpek",
+    "nameEN": "dog",
+    "category": "creature",
+    "gestaltPerspective": "Koşulsuz sevgiyi, sadakati veya yansıtılmış içsel saldırganlığı ve Topdog'un o yargılayıcı havlamalarını simgeler.",
+    "youAreStatement": "Sen o köpeksin; rüyayı görene o sadakatle sarılan ama zincirlerinden kurtulduğunda ona dişlerini gösteren o yabani öfkesin.",
+    "explorationQuestions": [
+      "Kime sadakatle bağlısın, kime boyun eğiyorsun?",
+      "Havlarken o gırtlağında biriken öfke uyanık hayatında kime karşı söyleyemediğin çığlık?",
+      "Zincirlerini kopardığında nereye koşmak istersin?"
+    ],
+    "polarities": ["evcil sadakat vs. vahşi saldırganlık"],
+    "contactDynamic": "projection",
+    "integrationHint": "Köpeğin o havlama ve sınır koruma gücünü boğazında hissetmek; uyanık hayatta sınırlarını dürüstçe haykırmak.",
+    "coOccurringSymbols": ["zincir", "kovalayan", "et"],
+    "emotionalTone": ["huzur", "diger"],
+    "sampleInterpretation": "Sen o zincirlerini kıran sadık köpeksin; uyanık hayatında artık başkalarına boyun eğmeyi bırakıp kendi alanını o vahşi gücünle koruyorsun."
+  },
+  {
+    "name": "kedi",
+    "nameEN": "cat",
+    "category": "creature",
+    "gestaltPerspective": "Bağımsızlığı, sezgileri, uyanık hayattaki o narin temas sınırlarını veya tırnaklarını saklayan kırılganlığı simgeler.",
+    "youAreStatement": "Sen o kedisin; sessizce adımlayan, mırıldanırken şefkat isteyen ama tehdit edildiğinde tırnaklarını çıkaran o bağımsız ruhsun.",
+    "explorationQuestions": [
+      "Dokunulmaktan hoşlanıyor musun, sınırlarını nasıl çiziyorsun?",
+      "Tırnaklarını çıkardığında o patilerindeki güç bedeninde neyi canlandırıyor?",
+      "Karanlıkta gören o gözlerinle uyanık hayatında neyi görmeye çalışıyorsun?"
+    ],
+    "polarities": ["uysal şefkat vs. yırtıcı bağımsızlık"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Kedinin o yumuşak ama mesafeli sınır koyma becerisini sahiplenmek; uyanık hayatta bağımsızlığını koruyarak temas kurmak.",
+    "coOccurringSymbols": ["el", "ev", "oda"],
+    "emotionalTone": ["huzur", "merak"],
+    "sampleInterpretation": "Sen o tırnaklarını saklayan narin kedisin; uyanık hayatında artık o kendi alanını koruma gücüne ve şefkatine dürüstçe sahip çıkıyorsun."
+  },
+  {
+    "name": "at",
+    "nameEN": "horse",
+    "category": "creature",
+    "gestaltPerspective": "Özgür yaşam gücünü, cinselliği, uyanık hayattaki dizginlenemez dürtüleri simgeler.",
+    "youAreStatement": "Sen o atsın; yeleleri rüzgarda uçuşan, nallarıyla yeri sarsan, o dizginlenemez vahşi özgürlük gücünün kendisisin.",
+    "explorationQuestions": [
+      "At olarak sırtındaki o binici (Topdog kontrolü) seni nereye dizginliyor?",
+      "Şaha kalktığında o arka bacaklarında hissettiğin devasa güç bedeninde nereye yerleşiyor?",
+      "Dizginlerini kopardığında nereye koşacaksın?"
+    ],
+    "polarities": ["dizginlenmiş uysallık vs. şaha kalkan yabani özgürlük"],
+    "contactDynamic": "retroflection",
+    "integrationHint": "Atın o şaha kalkan, yeri sarsan gücünü bacaklarında ve kalbinde hissetmek; uyanık hayatta dizginleri eline almak.",
+    "coOccurringSymbols": ["yol", "kamçı", "rüzgar"],
+    "emotionalTone": ["merak", "huzur"],
+    "sampleInterpretation": "Sen o şaha kalkan vahşi atsın; uyanık hayatında artık o başkalarının kamçılarını ve dizginlerini reddedip kendi özgürlüğüne koşuyorsun."
+  },
+  {
+    "name": "kuş",
+    "nameEN": "bird",
+    "category": "creature",
+    "gestaltPerspective": "Zihinsel özgürlüğü, uyanık hayattaki dertlerden sıyrılma arzusunu veya yeryüzü gerçekliğinden kaçışı simgeler.",
+    "youAreStatement": "Sen o kuşsun; kanatlarını açıp rüzgarda süzülen, kafesleri yırtıp gökyüzüne uçan o özgür ruhun kendisisin.",
+    "explorationQuestions": [
+      "Bir kafeste tutsak mısın, yoksa gökyüzünde mi?",
+      "Kanat çırparken o göğüs kafesinde hissettiğin hafiflik uyanık hayatında neye karşılık geliyor?",
+      "Yere inip yem yemek senin için hangi bedensel gerçeklikle temas kurmaktır?"
+    ],
+    "polarities": ["kafesteki tutsaklık vs. gökyüzündeki sınırsız uçuş"],
+    "contactDynamic": "deflection",
+    "integrationHint": "Kafesin kapısını kendi gagasıyla açmak; uyanık hayattaki o zihinsel kafesleri yırtıp özgürleşmek.",
+    "coOccurringSymbols": ["kafes", "gökyüzü", "rüzgar"],
+    "emotionalTone": ["huzur", "merak"],
+    "sampleInterpretation": "Sen o kanatlarını göğe açan özgür kuşsun; artık uyanık hayatındaki o dar kafeslerini arkanda bırakıp kendi rüzgarınla uçuyorsun."
+  },
+  {
+    "name": "balık",
+    "nameEN": "fish",
+    "category": "creature",
+    "gestaltPerspective": "Duygusal derinliklerde sessizce süzülen o narin parçayı, sezgileri veya confluence içindeki erimeyi simgeler.",
+    "youAreStatement": "Sen o balıksın; suyun o en karanlık derinliklerinde sessizce süzülen, solungaçlarıyla okyanusun hislerini doğrudan soluyansın.",
+    "explorationQuestions": [
+      "Balık olarak suyun dışında (karada) kaldığında o nefessizlik bedeninde nereye dokunuyor?",
+      "Akvaryumda tutsak mısın, derin okyanusta mı?",
+      "Oltaya yakalandığında o ağzındaki acı uyanık hayatındaki hangi tuzağa karşılık geliyor?"
+    ],
+    "polarities": ["derin okyanustaki sessiz akış vs. akvaryumdaki darlık"],
+    "contactDynamic": "confluence",
+    "integrationHint": "Balığın o su içindeki sessiz ve çabasız süzülüşünü beden kaslarında hissetmek; uyanık hayatta nehri itmeden akışta kalmak.",
+    "coOccurringSymbols": ["deniz", "akvaryum", "olta"],
+    "emotionalTone": ["huzur", "endise"],
+    "sampleInterpretation": "Sen o derin suların sessiz balığısın; artık uyanık hayatının o gürültülü gidişatını durdurup kendi derin akışında huzurla süzülüyorsun."
+  },
+  {
+    "name": "örümcek",
+    "nameEN": "spider",
+    "category": "creature",
+    "gestaltPerspective": "Yansıtılmış boğucu anne figürünü, ağlarıyla avını sıkıştıran manipülasyonları simgeler.",
+    "youAreStatement": "Sen o örümceksin; sekiz bacağınla karanlık köşelerde ağlarını ören, uyanık hayatında herkesi kontrol etmek için sinsi tuzaklar hazırlayansın.",
+    "explorationQuestions": [
+      "Bu ağı kimin için örüyorsun?",
+      "Örümcek olarak o karanlık köşede çocukluğundan kalma hangi korkuyu saklıyorsun?",
+      "Kendi ördüğün ağa sıkıştığında ne hissedeceksin?"
+    ],
+    "polarities": ["kontrolcü ağ vs. kendi ağına takılma"],
+    "contactDynamic": "projection",
+    "integrationHint": "Örümceğin o sabırlı ağ örme becerisini sahiplenmek; kontrolcü manipülasyonu yaratıcı bir güce dönüştürmek.",
+    "coOccurringSymbols": ["ağ", "karanlık köşe", "canavar"],
+    "emotionalTone": ["endise", "merak"],
+    "sampleInterpretation": "Sen o karanlık köşelerdeki sabırlı örümceksin; uyanık hayatında artık o kontrol ağlarını bırakıp kendi yaratıcı gücünü dürüstçe sahipleniyorsun."
+  }
+]

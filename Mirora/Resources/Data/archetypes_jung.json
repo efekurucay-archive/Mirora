@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Golge",
+    "nameEN": "Shadow",
+    "definition": "Egonun ahlaken, sosyal olarak ya da kisisel olarak kabul edilemez buldugu icin bastirdigi, disladigi ve reddettigi tum psisik niteliklerin butunudur. Golge yalnizca kotu olani degil, ayni zamanda aile veya toplum baskisi yuzunden bastirilmis yaratici potansiyelleri de (altin golge) barindirir. Bireylesmenin asilmasi gereken ilk kapisidir.",
+    "dreamManifestations": ["Ruyayi goren kisiyle ayni cinsiyetten tekinsiz yabancilar", "hirsizlar", "saldirganlar", "kirli veya dislanmis figurler", "kurt veya yilan gibi vahsi hayvanlar"],
+    "relatedSymbols": ["karanlik sokak", "bodrum", "maske", "canavar", "yilan", "kir", "kacis eylemi"],
+    "individuationRole": "Bireylesmenin asilmasi gereken ilk kapisidir. Golgenin fark edilmesi ve onun barindirdigi primal enerjinin bilince entegre edilmesi, sahte mukemmellik iddiasini yikarak ruhsal durustluk ve butunluk saglar.",
+    "dangerIfSuppressed": "Bastirilir veya reddedilirse dis dunyaya (baskalarina) yansitilir; kisi surekli baskalarini yargilar, nefret dolu ve nevrotik bir katilik icine girer, nihayetinde golge otonom olarak dis kader biciminde egoya carpar."
+  },
+  {
+    "name": "Anima",
+    "nameEN": "Anima",
+    "definition": "Bir erkegin kolektif bilincdisinda tasidigi, binlerce yillik disil deneyimlerin kristalize olmus otonom imajıdir. Erkegin duygusal dunyasini, sezgilerini ve ruhla olan iliskisini yonetir. Ruh rehberi (psychopompos) rolu ustlenir.",
+    "dreamManifestations": ["Bilinmeyen cekici kadinlar", "deniz kizlari", "bilge kadin rehberler", "fahiseler", "cadilar"],
+    "relatedSymbols": ["su birikintisi", "ayna", "kadeh", "gul", "magara", "kuyu", "bahce"],
+    "individuationRole": "Erkegin kati mantiksal sinirlarini esneterek sezgilerine, yaraticiliğina ve ruhsal derinliklerine (Self'e) giden yolu acan ruh rehberi (psychopompos) rolunu ustlenir.",
+    "dangerIfSuppressed": "Ihmal edilirse erkek asiri rasyonel, kuru, huysuz ve duygusuz bir karaktere burunur; nevrotik ruh hali dalgalanmalari (anima possession) yasar ve gercek kadinlara imkansiz beklentiler yansitir."
+  },
+  {
+    "name": "Animus",
+    "nameEN": "Animus",
+    "definition": "Bir kadinin kolektif bilincdisinda tasidigi otonom maskulen imajdir. Kadinin mantik yurutme, harekete gecme gucunu, dis dunyadaki iradesini ve entelektuel derinligini simgeler. Kadinin duygusal girdaplardan siyrilmasini saglar.",
+    "dreamManifestations": ["Bilge yasli adamlar", "askerler", "haydutlar", "entelektuel rehberler", "yabanci bir erkek grubu"],
+    "relatedSymbols": ["kilic", "anahtar", "dag zirvesi", "mesale", "kitap", "ruzgar"],
+    "individuationRole": "Kadinin duygusal girdaplardan siyrilarak rasyonel kararlar almasini, yaratici fikirlerini dis dunyada cesaretle hayata gecirmesini saglar.",
+    "dangerIfSuppressed": "Animus kadini ele gecirirse (animus possession), kadin dogmatik, tartismaci, kati fikirli ve sefkatten uzak bir yapiya burunur; kendi otantik disil dogasini yitirerek sahte bir maskulen zirh edinir."
+  },
+  {
+    "name": "Benlik",
+    "nameEN": "Self",
+    "definition": "Psisenin hem merkezi hem de butununu kapsayan en askin arketipidir. Bilinc ile bilincdisinin uyumlu birligini ve kozmik butunlugu temsil eder. Tanri imgesinin ruhsal karsilığidir. Bireylesme surecinin nihai hedefidir.",
+    "dreamManifestations": ["Muazzam bir parilti sacan figurler", "tac giymis hukumdarlar", "ilahi cocuklar", "goz kamastirici geometrik yapilar"],
+    "relatedSymbols": ["mandala", "altin cicek", "mucevher", "kare kale", "daire", "altin"],
+    "individuationRole": "Bireylesme surecinin nihai hedefidir. Egonun kendi sinirli arzularindan vazgecip transpersonal bir amaca (Self'e) boyun egmesini saglar.",
+    "dangerIfSuppressed": "Ego kendisini Self ile ozdeslesirirse psikolojik sisme (enflasyon) ve tanricilik hezeyanlan baslar; eger Self'ten tamamen koparsa derin bir anlamsizlik ve depresyon (yabancilasmma) ortaya cikar."
+  },
+  {
+    "name": "Persona",
+    "nameEN": "Persona",
+    "definition": "Bireyin topluma uyum saglamak, kabul gormek ve kendisini korumak icin edindigi sosyal maskeler butunudur. Egonun dis dunyaya sundugu vitrindir. Dis dunya ile iliskileri duzenleyen zorunlu bir aractir ve egoyu korur.",
+    "dreamManifestations": ["Resmi uniformalar", "maskeler", "tiyatro oyunculari", "asiri sik giysiler giyen kisiler"],
+    "relatedSymbols": ["elbise", "uniforma", "tiyatro sahnesi", "makyaj", "maske", "ayna"],
+    "individuationRole": "Dis dunya ile iliskileri duzenleyen zorunlu bir aractir; egoyu korur.",
+    "dangerIfSuppressed": "Eger ego kendisini personayla tamamen ozdeslesirirse gercek benligini unutur; sig, sahte ve tamamen baskalarinin onayina bagimli bir robota donuserek nevrotik krizlere surulklenir."
+  },
+  {
+    "name": "Kahraman",
+    "nameEN": "Hero",
+    "definition": "Psisik butunlugu (Self'i) kazanmak icin bilincdisinin canavarlariyla (anne kompleksi, golge) savasmayyi ve zorlu engelleri asmayi goze alan ego gucunu temsil eder. Egoyu edilgenlikten kurtararak donusum yolculuguna cikmaya zorlar.",
+    "dreamManifestations": ["Savascilar", "zor durumdaki insanlari kurtaran cesur figurler", "ruyayi goren kisinin ruyadaki aktif mucadeleci hali"],
+    "relatedSymbols": ["kilic", "kalkan", "ejderha", "kale", "zorlu nehir gecisleri", "hazine"],
+    "individuationRole": "Egoyu edilgenlikten kurtararak donusum yolculuguna (bireylesme) cikmaya zorlar; yeni bilinc duzeyleri kazanilmasini saglar.",
+    "dangerIfSuppressed": "Kahraman arketipiyle asiri ozdeslesean ego, kendi sinirlarini unutarak kibirli bir kurtarici kompleksine kapilabilir ve trajik bir cokus yasayabilir."
+  },
+  {
+    "name": "Bilge Yasli",
+    "nameEN": "Wise Old Sage",
+    "definition": "Egonun sinirlarini asan askin bilginin, sezgisel ongorunun ve icgudusel dogrulugun otonom sesidir. Cikimaza giren egoya yolunu aydinlatir ve ruyayi goren kisiyi kadim insanlik mirasinin bilgeligiyle baglar.",
+    "dreamManifestations": ["Yasli bilge bir dede", "ak sacli bilge bir kadin", "kutuphaneci", "saman", "eski bir ogretmen"],
+    "relatedSymbols": ["asa", "lamba", "kutsal kitap", "anahtar", "baykus", "antik parsomenler"],
+    "individuationRole": "Cikmaza giren egoya, feda etmesi gereken yonleri gostererek yolunu aydinlatir; ruyayi goren kisiyi kadim insanlik mirasinin bilgeligiyle baglar.",
+    "dangerIfSuppressed": "Bu sese asiri bagimlilik duymak, egoyu kendi iradesini kullanmaktan alikoyabilir ve ruyayi goren kisiyi hayalperest bir edilgenlige surukleyebilir."
+  },
+  {
+    "name": "Trickster",
+    "nameEN": "Trickster",
+    "definition": "Katilashmis kurallari, sosyal normlari ve egonun kibirli planlarini altust eden; kaos yaratarak degisimin onunu acan otonom haylaz guctur. Egonun kati savunma mekanizmalarini mizah ve kaos yoluyla kirar.",
+    "dreamManifestations": ["Palyacolar", "sakacılar", "hirsizlar", "sekil degistiren otonom varliklar", "kurnaz kucuk hayvanlar"],
+    "relatedSymbols": ["maske", "zar", "labirent", "tilki", "maymun", "golge oyunlari"],
+    "individuationRole": "Egonun kati savunma mekanizmalarini mizah ve kaos yoluyla kirarak, esnekligi ve bilinmeyen olanklari kabul etmeyi ogretir.",
+    "dangerIfSuppressed": "Trickster enerjisi kontrolsuz kaldiginda birey hayati ciddiye alamaz, surekli sabotajci bir tutum sergiler ve iliskilerinde derinlik kuramaz."
+  },
+  {
+    "name": "Buyuk Anne",
+    "nameEN": "Great Mother",
+    "definition": "Yasami doguran, besleyen ve koruyan ilksel rahim ile; yaratilani geri yutan, bogan ve yok eden yutucu karanlik arasindaki cift kutuplu arketipsel guctur. Bireyin dogayla, kendi bedeniyle ve duygusal kokleriyle bag kurmasini saglar.",
+    "dreamManifestations": ["Dev disi figurler", "kraliceler", "cadilar", "karanlik magaralardaki yasli kadinlar", "koruyucu sefkatli anneler"],
+    "relatedSymbols": ["toprak", "magara", "kuyu", "okyanus", "bugday basagi", "orumcek"],
+    "individuationRole": "Bireyin dogayla, kendi bedeniyle ve duygusal kokleriyle bag kurmasini saglar; egoyu besler ya da onun olgunlasmasi icin onu feda etmeye zorlar.",
+    "dangerIfSuppressed": "Negatif yonde (yutucu anne) egoyu cocuksu bir bagimlilikta tutarak bireyin bagimsiz bir yetiskin olmasini engeller, nevrotik atalete yol acar."
+  },
+  {
+    "name": "Ilahi Cocuk",
+    "nameEN": "Puer Aeternus",
+    "definition": "Egonun gecmisteki kirilgan safligini degil; gelecege donuk yenilenme potansiyelini, sarsilmaz hayati gucu ve ruhun saf yaraticiliginisimgeler. Bireye katilashmis yetiskinlik dunyasinda yeni bir baslangic yapma cesareti sunar.",
+    "dreamManifestations": ["Tehlikelerden mucizevi bir sekilde kurtulan bebekler", "parildayan cocuklar", "ucan kucuk erkek cocuklari"],
+    "relatedSymbols": ["bebek besigi", "yeni dogan gunes", "tomurcuk", "yumurta", "kelebek"],
+    "individuationRole": "Bireye katilashmis yetiskinlik dunyasinda yeni bir baslangic yapma cesareti, yaratici cosku ve psikolojik yenilenme sunar.",
+    "dangerIfSuppressed": "Puer Aeternus kompleksiyle ozdeslesen kisi, gercek sorumluluklan almayi reddeden, hayati surekli erteleyen gecici bir yasam (provisional life) surer."
+  },
+  {
+    "name": "Yaratici",
+    "nameEN": "Creator",
+    "definition": "Psisenin maddesel dunyaya form verme, kaos icinden yeni bir duzen ve sanat eseri cikarma durtusunu yoneten yaratici libido gucudur. Bilincdisinin ham, karmasik materyalini sanatsal veya entelektuel formlara doker.",
+    "dreamManifestations": ["Ressamlar", "mimarlar", "heykeltiraslar", "marangozlar", "karmasik yapilar insa eden ustalar"],
+    "relatedSymbols": ["comlekci carki", "firca", "cekic", "pergel", "simyaci ocagi"],
+    "individuationRole": "Bilincdisinin ham, karmasik materyalini sanatsal veya entelektuel formlara dokerek butunlesme surecini somutlastirir.",
+    "dangerIfSuppressed": "Yaratici guc yasanmadiginda (floating charge of energy) bireyde derin bir huzursuzluk, kaygi ve baskalarina karsi yikici kiskancliklar gelisir."
+  },
+  {
+    "name": "Hukumdar",
+    "nameEN": "Ruler",
+    "definition": "Psisenin sinirlarini cizen, duzeni kuran, otonom kompleksler arasindaki adaleti ve barisi saglayan merkezi otorite gucudur. Bilincdisi durtulerin egoyuistila etmesini onleyerek ruhsal dengenin korunmasini saglar.",
+    "dreamManifestations": ["Krallar", "kraliceler", "adil hakimler", "ust duzey yoneticiler"],
+    "relatedSymbols": ["tac", "taht", "saray", "asa", "muhur", "terazi"],
+    "individuationRole": "Bilincdisi durtulerin (kaosun) egoyu istila etmesini onleyerek ruhsal dengenin korunmasini ve icsel yasalarin isletilmesini saglar.",
+    "dangerIfSuppressed": "Tiranlasirsa (negatif hukumdar) bireyde asiri kontrolculuk, yeniliklere kapalilik, kati kurallar altinda kendi yaratici enerjisini ezme egilimi belirir."
+  }
+]

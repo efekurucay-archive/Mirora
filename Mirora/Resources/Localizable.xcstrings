@@ -1,0 +1,450 @@
+{
+  "sourceLanguage" : "tr",
+  "strings" : {
+    "morning_notification_body" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bu sabah ne hatırlıyorsun?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "What do you remember this morning?" } }
+      }
+    },
+    "onboarding_step1_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Rüyalarında kendini gör." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "See yourself in your dreams." } }
+      }
+    },
+    "onboarding_step1_body" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Mirora, rüyalarını Freud, Jung ve Gestalt gibi okullarla okuyarak sana tutulan bir ayna sunar." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Mirora reads your dreams through the lenses of Freud, Jung and Gestalt, holding up a mirror to you." } }
+      }
+    },
+    "onboarding_step2_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Her sabah, bir yorum." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Every morning, an interpretation." } }
+      }
+    },
+    "onboarding_step2_body" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Gördüğün rüyayı yaz; seçtiğin psikoloji okuluna göre sembolleri açımlayalım." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Write down your dream; we will unfold its symbols through your chosen school of psychology." } }
+      }
+    },
+    "onboarding_step3_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Zamanla, örüntüler." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Over time, patterns." } }
+      }
+    },
+    "onboarding_step3_body" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Tekrar eden semboller ve duygular, bilinçdışının sessizce söylediklerini gösterir." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Recurring symbols and emotions reveal what the unconscious whispers quietly." } }
+      }
+    },
+    "auth_welcome" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hoş geldin." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Welcome." } }
+      }
+    },
+    "auth_privacy" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Rüyaların sadece senin. Sadece sen görürsün." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Your dreams are yours alone. Only you can see them." } }
+      }
+    },
+    "auth_apple" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Apple ile devam et" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Continue with Apple" } }
+      }
+    },
+    "auth_google" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Google ile devam et" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Continue with Google" } }
+      }
+    },
+    "auth_or_email" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "veya e-posta" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "or email" } }
+      }
+    },
+    "auth_login" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Giriş yap" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Sign in" } }
+      }
+    },
+    "auth_register" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Kayıt ol" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Sign up" } }
+      }
+    },
+    "auth_no_account" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hesabın yok mu?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Don't have an account?" } }
+      }
+    },
+    "auth_has_account" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Zaten hesabın var mı?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Already have an account?" } }
+      }
+    },
+    "school_picker_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hangi ayna ile bakalım?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Which mirror shall we use?" } }
+      }
+    },
+    "school_picker_subtitle" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Seçtiğin okul yorumlarını şekillendirir. İstediğin zaman değiştirebilirsin." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Your chosen school shapes the interpretations. You can change it anytime." } }
+      }
+    },
+    "home_greeting_morning" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Günaydın" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Good morning" } }
+      }
+    },
+    "home_greeting_evening" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "İyi akşamlar" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Good evening" } }
+      }
+    },
+    "home_subtitle_morning" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bugün, dün gece konuşur." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Today, last night speaks." } }
+      }
+    },
+    "home_subtitle_evening" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ay yavaş ilerliyor." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The moon moves slowly." } }
+      }
+    },
+    "home_last_dream" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "SON RÜYAN" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "LAST DREAM" } }
+      }
+    },
+    "home_empty_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Henüz bir rüya kaydetmedin." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "You haven't recorded a dream yet." } }
+      }
+    },
+    "home_empty_subtitle" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Aşağıdaki butona dokunarak başlayabilirsin." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Tap the button below to start." } }
+      }
+    },
+    "dream_entry_prompt" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bu gece ne gördün?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "What did you see tonight?" } }
+      }
+    },
+    "dream_entry_placeholder" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Rüyayı hatırladığın gibi, akışla yaz. Mantık ya da sıra aramaya gerek yok…" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Write as you remember, let it flow. No need for logic or order…" } }
+      }
+    },
+    "dream_entry_interpret" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Yorumla →" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Interpret →" } }
+      }
+    },
+    "loading_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Rüyan okunuyor" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Reading your dream" } }
+      }
+    },
+    "loading_step1" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Metin ayrıştırılıyor" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Parsing text" } }
+      }
+    },
+    "loading_step2" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Semboller kütüphaneyle eşleşiyor" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Matching symbols with library" } }
+      }
+    },
+    "loading_step4" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Yorum dokunuyor" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Interpretation arriving" } }
+      }
+    },
+    "interpretation_symbols" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "BELİRGİN SEMBOLLER" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "PROMINENT SYMBOLS" } }
+      }
+    },
+    "interpretation_other_schools" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Diğer okullarla oku" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Read with other schools" } }
+      }
+    },
+    "journal_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Günlük" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Journal" } }
+      }
+    },
+    "journal_filter_all" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Tümü" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "All" } }
+      }
+    },
+    "insights_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "İçgörüler" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Insights" } }
+      }
+    },
+    "insights_period" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Son 30 gün" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Last 30 days" } }
+      }
+    },
+    "insights_top_symbols" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "EN SIK SEMBOLLER" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "MOST FREQUENT SYMBOLS" } }
+      }
+    },
+    "insights_tones" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "BASKIN DUYGUSAL TONLAR" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "DOMINANT EMOTIONAL TONES" } }
+      }
+    },
+    "insights_schools" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "OKULLARIN GETİRİSİ" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "SCHOOL DISTRIBUTION" } }
+      }
+    },
+    "insights_empty" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "İçgörü için biraz daha rüya gerekli." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "A few more dreams needed for insights." } }
+      }
+    },
+    "settings_interpretation_prefs" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Yorum tercihleri" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Interpretation preferences" } }
+      }
+    },
+    "settings_primary_school" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Birincil okul" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Primary school" } }
+      }
+    },
+    "settings_reminder" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hatırlatıcı" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Reminder" } }
+      }
+    },
+    "settings_privacy" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Gizlilik" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Privacy" } }
+      }
+    },
+    "settings_export" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Verilerimi indir" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Download my data" } }
+      }
+    },
+    "settings_delete" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Verilerimi sil" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete my data" } }
+      }
+    },
+    "settings_delete_confirm" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Tüm rüyalar, yorumlar ve semboller kalıcı olarak silinecek. Bu işlem geri alınamaz." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "All dreams, interpretations, and symbols will be permanently deleted. This cannot be undone." } }
+      }
+    },
+    "settings_footer" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Mirora · 1.0.0 · KVKK uyumlu.\nVerilerin yalnızca cihazında ve şifreli saklanır." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Mirora · 1.0.0 · GDPR compliant.\nYour data is stored only on your device, encrypted." } }
+      }
+    },
+    "paywall_badge" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "MIRORA DERİN" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "MIRORA DEEP" } }
+      }
+    },
+    "paywall_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Daha derin aynalar, sınırsız okumalar." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Deeper mirrors, unlimited readings." } }
+      }
+    },
+    "paywall_subtitle" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Üç okulu da aynı anda, sınırsız rüya ile kullan." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Use all three schools at once, with unlimited dreams." } }
+      }
+    },
+    "paywall_cta" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "7 gün ücretsiz dene" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Try 7 days free" } }
+      }
+    },
+    "paywall_cancel" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "İstediğin zaman iptal edebilirsin. Yenilemeden 24 saat önce." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Cancel anytime. 24 hours before renewal." } }
+      }
+    },
+    "tab_home" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ana Sayfa" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Home" } }
+      }
+    },
+    "tab_journal" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Günlük" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Journal" } }
+      }
+    },
+    "tab_insights" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "İçgörüler" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Insights" } }
+      }
+    },
+    "tab_profile" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Profil" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Profile" } }
+      }
+    },
+    "error_network" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bağlantı kesildi. Tekrar dene." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Connection lost. Try again." } }
+      }
+    },
+    "error_rate_limit_free" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bu ayki ücretsiz hakkın doldu." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Your free quota for this month has been used." } }
+      }
+    },
+    "error_service" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Aynamız şu an pus altında. Birkaç dakika sonra tekrar dene." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Our mirror is fogged right now. Try again in a few minutes." } }
+      }
+    },
+    "common_continue" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Devam" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Continue" } }
+      }
+    },
+    "common_start" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Başla" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Start" } }
+      }
+    },
+    "common_close" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Kapat" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Close" } }
+      }
+    },
+    "common_retry" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Tekrar dene" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Try again" } }
+      }
+    },
+    "common_cancel" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Vazgeç" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Cancel" } }
+      }
+    },
+    "common_delete" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sil" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete" } }
+      }
+    },
+    "framework_freud_name" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Freud" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Freud" } }
+      }
+    },
+    "framework_freud_desc" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Rüyaları bilinçdışı arzuların, bastırılmış duyguların dili olarak okur." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Reads dreams as the language of unconscious desires and repressed emotions." } }
+      }
+    },
+    "framework_jung_name" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Jung" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Jung" } }
+      }
+    },
+    "framework_jung_desc" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Arketipler ve kolektif bilinçdışı üzerinden sembolik anlamları arar." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Seeks symbolic meanings through archetypes and the collective unconscious." } }
+      }
+    },
+    "framework_gestalt_name" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Gestalt" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Gestalt" } }
+      }
+    },
+    "framework_gestalt_desc" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Her sembolü rüyayı görenin bir parçası olarak ele alır; bütünü vurgular." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Treats each symbol as a part of the dreamer; emphasizes the whole." } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

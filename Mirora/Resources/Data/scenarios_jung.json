@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Karanlik bir figur tarafindan kovalanmak",
+    "nameEN": "Being chased by a dark figure",
+    "interpretation": "Ruyayi goren kisi, kendi benliginin bir parcasi olan ama bilincin kabul etmekte zorlandigi golge yonlerinden kacmaktadir. Kacilan figur, ruyayi goren kisinin bastirdigi yasamsal gucu, ofkeyi veya arzulari temsil eder. Kovalanma eylemi, bu bastirilmis icerigin artik daha fazla yok sayilamayacagini ve bilince dahil olmak istedigini gosterir.",
+    "keyArchetypes": ["Golge"],
+    "relatedSymbols": ["karanlik", "kosma", "orman", "maskeli yabanci"],
+    "individuationMessage": "Kacmayi birakip arkaya donmek ve kovalanan tehditkar figurle durustce yuzlesmek, bastirilmis gucun bilince entegre edilerek butunlesmenin baslamasini saglar."
+  },
+  {
+    "name": "Dislerin dokulmesi",
+    "nameEN": "Loss of teeth",
+    "interpretation": "Bu senaryo genellikle egonun dis dunyadaki kontrolunu, gucunu veya cekiciligini kaybetme kaygisiyla iliskilidir. Hayata karsi isirma (karar alma ve uygulama) yetisinde bir zayiflama oldugunu, ruyayi goren kisinin mevcut bir durum karsisinda kendisini savunmasiz hissettigini gosterir. Ayni zamanda bir buyume ve gecis krizidir.",
+    "keyArchetypes": ["Ego", "Puer Aeternus"],
+    "relatedSymbols": ["ayna", "kan", "banyo", "okul"],
+    "individuationMessage": "Eski guc ve kontrol yontemlerinin artik ise yaramadigini kabul etmek, savunmasizligi benimseyerek daha derin ve olgun bir varolus zeminine gecis yapmayi gerektirir."
+  },
+  {
+    "name": "Yuksek bir yerden dusmek",
+    "nameEN": "Falling from a high place",
+    "interpretation": "Genellikle egonun gerceklikten koptugu, kendisini asiri yuksekte gordugu (sisme/enflasyon) durumlarin ardindan gelen dengeleyici bir ruyadir. Ruya, egoyu zorla da olsa yercekimine, yani topragin rasyonel ve sinirlari olan gercekligine dondurmaya calisir. Ego sismesi kirilmalidir.",
+    "keyArchetypes": ["Ego"],
+    "relatedSymbols": ["ucurum", "yuksek bina", "bosluk", "yercekimi"],
+    "individuationMessage": "Sinirlari olan kirilgan insan dogasini kabul etmek ve ayaklari yere basan daha durust bir gerceklikle yeniden kok salmak gereklilgini hatirlatir."
+  },
+  {
+    "name": "Topluluk onunde ciplak kalmak",
+    "nameEN": "Being naked in public",
+    "interpretation": "Sosyal uyum saglamak icin edinilen maskelerin (persona) artik ruyayi goren kisiyi koruyamadigini ve sahtelik hissi yarattigini gosterir. Kalabalik onundeki ciplakilik, egonun kusurlarinin ifsa olmasindan duydugu derin nevrotik korkuyu simgeler. Persona artik yetesiz kalmistir.",
+    "keyArchetypes": ["Persona", "Golge"],
+    "relatedSymbols": ["elbisesiz olmak", "sahne", "yargilayici gozler", "ayna"],
+    "individuationMessage": "Baskalarinin onayina dayali sahte kimlikleri feda ederek, kendi kusurlu ama otantik varolusunu cesaretle ortaya koyabilme yetisini simgeler."
+  },
+  {
+    "name": "Gokyuzunde suzulmek veya ucmak",
+    "nameEN": "Flying or floating in the sky",
+    "interpretation": "Gundelik yasamin agirligindan, sorumluluklarindan veya bedensel sinirlardan bir kacis arzusunu yansitir. Olumlu anlamda yeni ve genis bir perspektif kazanmayi simgelerken; olumsuz anlamda ruyayi goren kisinin pratik dunyadan tamamen koptugu bir fantezi dunyasinda yasadigina (puer aeternus ucusu) isaret eder.",
+    "keyArchetypes": ["Puer Aeternus"],
+    "relatedSymbols": ["bulut", "gokyuzu", "kanatlar", "ruzgar"],
+    "individuationMessage": "Genis gorus acisinin sundugu icgoruleri pratik hayatta sorumluluk alarak somutlastirmadikca, ucusun yalnizca gecici bir kacis olarak kalacagini gosterir."
+  },
+  {
+    "name": "Su altinda bogulmak veya nefessiz kalmak",
+    "nameEN": "Drowning or suffocating underwater",
+    "interpretation": "Ruyayi goren kisinin duygusal dunyasi veya bilincdisinin otonom akisi (kompleksler) tarafindan istila edildigini, egonun bu devasa dalgalar altinda ezildigini gosterir. Rasyonel bilincin cok zayif dustugu ve psisik dengenin bozuldugu kriz donemlerinde sikca gorulur.",
+    "keyArchetypes": ["Buyuk Anne", "Golge"],
+    "relatedSymbols": ["karanlik okyanus", "girdap", "derin su", "nefessiz kalmak"],
+    "individuationMessage": "Egonun kati kontrol takintisini birakip teslim olmasini, bilincdisinin sifa veren derinlikleriyle bogulmadan yuzebilmeyi ogrenmesi gerektigini gosterir."
+  },
+  {
+    "name": "Labirentte kaybolmak",
+    "nameEN": "Being lost in a labyrinth",
+    "interpretation": "Bireylesme yolculugunda merkeze giden yolun dogrusal olmadigini ve ruyayi goren kisinin su anda zorunlu bir arada kalmislik (liminalite) veya yon kaybi yasadigini gosterir. Bu kaybolus, eski dogrularin gecerligini yitirdigi ama yenilerinin henuz dogmadigi kutsal bir donusum evresidir.",
+    "keyArchetypes": ["Kahraman", "Self"],
+    "relatedSymbols": ["labirent duvarlari", "sis", "harita", "kuyu"],
+    "individuationMessage": "Kaybolmanin yolun kendisi oldugunu kabul etmek, disarida kestirme cozumler aramak yerine icsel merkeze giden dolayli patikalara guvenmeyi ogretir."
+  },
+  {
+    "name": "Sinava hazirliksiz girmek veya gec kalmak",
+    "nameEN": "Being unprepared for an exam or arriving late",
+    "interpretation": "Toplumsal beklentiler, basari kistaslari ve personanin yetersiz gorulme korkusuyla iliskilidir. Ruyayi goren kisi uyanik hayatinda mukemmeliyetci hedefler belirlemis ve kendi icsel dogasini (golgeyi/ihtiyaclari) ihmal etmis olabilir. Sosyal rollerden gelen baski bilince yansir.",
+    "keyArchetypes": ["Persona", "Ego"],
+    "relatedSymbols": ["sinav kagidi", "saat", "okul koridorlari", "gec kalmak"],
+    "individuationMessage": "Surekli kendini kanitlama ve baskalarini memnun etme baskinsindan siyrilarak, kendi icsel degerini dissal kistaslara baglamaktan vazgecme vaktini isaret eder."
+  },
+  {
+    "name": "Vefat etmis bir yakinla karsilasmak veya konusmak",
+    "nameEN": "Meeting or talking with a deceased loved one",
+    "interpretation": "Tamamlanmamis yas sureclerine, gecmise duyulan ozleme veya o yakinin psisemizde temsil ettigi arketipsel niteliklerin uyani isina isaret eder. Bu ruyalar genellikle ziyaret ruyalari niteliginde olup, bireyin ruhsal bir gecis doneminde atalardan gelen bilgece bir teselli veya uyari aldigini gosterir.",
+    "keyArchetypes": ["Bilge Yasli", "Buyuk Anne"],
+    "relatedSymbols": ["mezarlik", "eski ev", "los isik", "fisilti"],
+    "individuationMessage": "Gecmisin koklu deneyimleriyle barismayı, yarim kalmis hesaplasmalan kapatarak oradaki yasamsal gucu bugune tasimayi simgeler."
+  },
+  {
+    "name": "Evin icinde bilinmeyen gizli bir oda kesfetmek",
+    "nameEN": "Discovering a hidden room in your house",
+    "interpretation": "Egonun kendi ruhsal yapisinda (evinde) o gune kadar hic fark etmedigi yeni bir potansiyeli, yetenegiveya derinligi kesfettigini mujdeleyen son derece olumlu bir ruyadir. Bu oda genellikle tozlu ama icinde degerli nesneler barindiran kutsal bir alandir.",
+    "keyArchetypes": ["Self", "Anima"],
+    "relatedSymbols": ["anahtar", "tozlu kapi", "eski sandik", "parildayan nesne"],
+    "individuationMessage": "Egonun kendi dar sinirlarindan cok daha buyuk bir psisik zenginlige sahip oldugunu fark etmesini ve bu yeni kesfedilen potansiyelleri hayatina dahil etmesini soyler."
+  },
+  {
+    "name": "Vahsi bir kurt veya canavarla dovusmek",
+    "nameEN": "Fighting a wild wolf or monster",
+    "interpretation": "Bireyin icindeki ilkel durtulerin, kontrolsuz ofkenin veya baskilanmis hayvani yonlerin egoyu zorladigini ve egonun bunlarla mucadele ettigini gosterir. Kurt, gecenin ve karanlik ormanin gizemidir; canavarla savasmak ise kahramanin kendi bilincdisi komplekslerini evcillestirme cabasidir.",
+    "keyArchetypes": ["Golge", "Kahraman"],
+    "relatedSymbols": ["kurt", "kilic", "karanlik orman", "pence", "canavar"],
+    "individuationMessage": "Bu vahsi durtuleri oldurmeye calismak yerine, onlarin enerjisini anlamak ve bilincin yaratici hizmetine sunarak vahsiligi ehlilestirmek gerekliligiinvurgular."
+  },
+  {
+    "name": "Bir yilan tarafindan isirilmak",
+    "nameEN": "Being bitten by a snake",
+    "interpretation": "Bilincin kurdugu kati sinirlarin, otonom bir bilincdisi durtu (yilan) tarafindan aniden sarsilarak ihlal edildigini gosterir. Isirilma eylemi aci vericidir ancak bu aci, egoyu uykusundan uyandiran ve sifayi baslatan kutsal bir yara niteligindedir.",
+    "keyArchetypes": ["Trickster", "Anima", "Golge"],
+    "relatedSymbols": ["yilan disleri", "zehir", "topuk", "yesil bahce"],
+    "individuationMessage": "Bilincin asiri kati savunmalarinin sarsildigini; bu aci verici sarsintinin aslinda derin bir icsel donusumu ve sifayi baslatmak uzere gerceklestigini fisildar."
+  },
+  {
+    "name": "Zamanin durması veya saatin geriye akmasi",
+    "nameEN": "Time stopping or a clock running backwards",
+    "interpretation": "Ruyayi goren kisinin lineer zamanin (Chronos) disina cikarak, ruhun zamansiz arketipsel boyutuna (Kairos) adim attigini gosterir. Bireyin gecmise donuk cozulmmemis bir meseleyi (cocukluk travmasi veya unuttugu bir sozu) simdiye getirip cozmesi gerektigine isaret edebilir.",
+    "keyArchetypes": ["Self", "Puer Aeternus"],
+    "relatedSymbols": ["durmus saat", "kum saati", "antika esyalar", "dongusel mekanlar"],
+    "individuationMessage": "Ruhun zamaninin dogrusal degil dongusel oldugunu fark etmeyi; gecmisteki dugumleri cozmedenygelecege saglikli adimlar atilamayacagini gosterir."
+  },
+  {
+    "name": "Dipsiz bir kuyuya bakmak veya dusmek",
+    "nameEN": "Looking into or falling into a bottomless well",
+    "interpretation": "Kuyu, kolektif bilincdisinin en derin katmanlarina acilan dikey bir gecittir. Oraya bakmak veya dusmek, egonun kendi derinliklerindeki bilgelik pinarinauulasma arzusunu ya da bilincdisinin derinliklerinde bogulma (istila edilme) korkusunu simgeler.",
+    "keyArchetypes": ["Anima", "Self"],
+    "relatedSymbols": ["kuyu bilezigi", "kova", "derin karanlik", "yeralti sulari"],
+    "individuationMessage": "En derin susuzlugu giderecek sifali suyun en karanlik derinlikte sakli oldugunu; korkulardan siyrilarak o icsel kuyuya guvenle inmeyi ogretir."
+  },
+  {
+    "name": "Treni, ucagi veya gemiyi kacirmak",
+    "nameEN": "Missing a train, plane, or ship",
+    "interpretation": "Ruyayi goren kisinin kolektif kaderin veya toplumsal akisin (tren/gemi) disina dustugunu; kendi bireysel yolunu bulmasi icin zorlandigini gosterir. Bu kacirma eylemi ilk basta basarisizlik hissi yaratsa da, bireyi suru psikolojisinden siyirarak ozgun bir yola cikmaya zorlayan telafi edici bir mudahaledir.",
+    "keyArchetypes": ["Ego", "Kahraman"],
+    "relatedSymbols": ["istasyon", "bilet", "kacan tren", "valiz"],
+    "individuationMessage": "Kolektif gidisatin kactigini; artik baskalarinin cizdigi raylar uzerinde gitmeyi birakip kendi biricik patikanizi cesaretle insa etmeniz gerektigini soyler."
+  }
+]

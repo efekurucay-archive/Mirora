@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Dişlerin dökülmesi",
+    "nameEN": "Teeth falling out",
+    "interpretation": "Dişlerin dökülmesi, psikanalitik kuramda kastrasyon kaygısının en klasik rüya temsilidir. Dişler, ısırma ve koparma güçleriyle egonun narsistik gücünü ve hayata nüfuz etme kabiliyetini simgeler. Bu gücün kaybı, cinsel iktidarın yitirilmesi korkusuyla doğrudan bağlantılıdır. Rüya sahibi uyanık yaşamda derin bir yetersizlik hissi veya kontrol kaybı endişesi yaşıyor olabilir.",
+    "keyConcepts": ["kastrasyon kaygısı", "narsistik yaralanma", "güç kaybı endişesi"],
+    "relatedSymbols": ["diş", "ayna", "kan", "dişçi"]
+  },
+  {
+    "name": "Suda boğulma",
+    "nameEN": "Drowning",
+    "interpretation": "Suda boğulmak, egonun bilinçdışından gelen bastırılmış dürtüler ve duygusal dalgalar altında ezilmesini simgeler. Su, anne rahmiyle ilişkilendirilen amniyotik sıvıyı temsil eder ve boğulma hissi, regresyon arzusu ile kontrol kaybı korkusu arasındaki çatışmayı yansıtır. Rüya sahibi uyanık yaşamda duygusal olarak bunalmış ve savunma mekanizmaları çökmüş olabilir.",
+    "keyConcepts": ["egonun dürtüler altında ezilmesi", "regresyon arzusu", "duygusal bunalım"],
+    "relatedSymbols": ["su", "deniz", "dalga", "nehir"]
+  },
+  {
+    "name": "Kalabalık içinde çıplak kalmak",
+    "nameEN": "Being naked in public",
+    "interpretation": "Kalabalık içinde aniden çıplak kalmak, çocukluk döneminin utanmasız teşhircilik hazzına duyulan bilinçdışı özlemin, yetişkin süperegosunun ahlaki denetimiyle çatışmasını yansıtır. Savunma mekanizmalarının aniden düşmesiyle gizlenen günahların ifşa olması kaygısını temsil eder. Bu rüya, rüya sahibinin toplumsal maskesinin ardında sakladığı gerçek benliğinin açığa çıkma korkusunu gösterir.",
+    "keyConcepts": ["ekshibisyonizm", "ifşa olma kaygısı", "sosyal maske düşmesi"],
+    "relatedSymbols": ["çıplaklık", "kalabalık", "okul", "maske"]
+  },
+  {
+    "name": "Düşmek veya uçurumdan yuvarlanmak",
+    "nameEN": "Falling from a height",
+    "interpretation": "Yüksekten düşmek, egonun ahlaki bir düşüşü veya bastırılmış dürtülere yenik düşmeyi simgeler. Freudyen perspektiften bakıldığında, düşme rüyaları çocukluk dönemindeki sallanma ve havada tutulma oyunlarının cinsel heyecanını da yansıtabilir. Düşüşün kontrolsüz oluşu, egonun süperegocu denetimi yitirmesi korkusuyla doğrudan ilişkilidir.",
+    "keyConcepts": ["ahlaki düşüş", "kontrol kaybı", "kastrasyon kaygısı"],
+    "relatedSymbols": ["uçurum", "dağ", "merdiven", "uçak"]
+  },
+  {
+    "name": "Kovalanmak veya takip edilmek",
+    "nameEN": "Being chased or pursued",
+    "interpretation": "Birisi veya bir şey tarafından kovalanmak, rüya sahibinin kendi bastırılmış cinsel veya saldırgan arzularından kaçışını simgeler. Takipçi figürü, egonun bilinçdışına sürgün ettiği ve kabul edemediği dürtüsel yönlerin dışsallaştırılmış halidir. Bu rüya, bastırılanın geri dönüşü tehdidini ve egonun bu karanlık güçler karşısındaki çaresizliğini yansıtır.",
+    "keyConcepts": ["bastırılanın geri dönüşü", "dürtü projeksiyonu", "ego çaresizliği"],
+    "relatedSymbols": ["yabancı", "canavar", "kurt", "karanlık"]
+  },
+  {
+    "name": "Sınava geç kalmak veya hazırlıksız yakalanmak",
+    "nameEN": "Being late for an exam or unprepared",
+    "interpretation": "Sınav rüyaları, süperegonun bitmek bilmeyen yargılamasını ve performans kaygısını temsil eder. Freud'a göre bu rüyalar yalnızca geçmişte başarıyla geçilmiş sınavlardan sonra görülür ve amacı rüya sahibini teselli etmektir. Ancak derin düzeyde, uyanık yaşamdaki yetersizlik hissi ve otoriteyle hesaplaşma kaygısını yansıtır.",
+    "keyConcepts": ["süperego yargılaması", "performans anksiyetesi", "otorite hesaplaşması"],
+    "relatedSymbols": ["okul", "saat", "öğretmen", "geç kalmak"]
+  },
+  {
+    "name": "Uçmak veya havada süzülmek",
+    "nameEN": "Flying or floating in the air",
+    "interpretation": "Uçma rüyaları, yerçekimine meydan okuyan libidinal özgürleşme fantezisini ve fallik erektil gücü simgeler. Çocukluk dönemindeki sallanma oyunlarının cinsel heyecanının rüyadaki tekrarıdır. Göğe yükseliş, cinsel gerilimin tırmanışını simgelerken, aniden düşme korkusu kastrasyon kaygısıyla ilişkili iktidarsızlık endişesini temsil eder.",
+    "keyConcepts": ["libidinal özgürleşme", "fallik erektil güç", "çocuksu heyecan"],
+    "relatedSymbols": ["kuş", "uçak", "gökyüzü", "bulut"]
+  },
+  {
+    "name": "Ölü birini canlı görmek",
+    "nameEN": "Seeing a deceased person alive",
+    "interpretation": "Ölmüş bir yakını rüyada canlı görmek, egonun o kişinin kaybını kabullenmekte zorlandığını ve yas sürecinin tamamlanamadığını gösterir. Bastırılmış suçluluk duyguları ve tamamlanmamış nesne ilişkileri rüya sahnesinde telafi edilmeye çalışılır. Bu rüya, geçmişe duyulan narsistik bağlılığın ve özgür bırakılmamış libidinal yatırımın göstergesidir.",
+    "keyConcepts": ["yas çalışması direnci", "nesne ilişkileri telafisi", "suçluluk deşarjı"],
+    "relatedSymbols": ["ölü kişi", "mezarlık", "eski ev", "tabut"]
+  },
+  {
+    "name": "Treni veya uçağı kaçırmak",
+    "nameEN": "Missing a train or plane",
+    "interpretation": "Treni kaçırmak, psikanalitik literatürde ölüm korkusunun rüyadaki en yaygın ikamesidir. Rayların önceden belirlenmiş olması, kaçınılmaz kaderi ve yaşam akışını temsil eder. Bu rüya, zamanın tükenişine karşı duyulan varoluşsal kaygıyı ve hayattan kopma korkusunu yansıtır. Süperegocu katı kuralların belirlediği ahlaki sınırları da simgeler.",
+    "keyConcepts": ["ölüm korkusu ikamesi", "varoluşsal kaygı", "zaman tükenmesi"],
+    "relatedSymbols": ["tren", "saat", "istasyon", "yolculuk"]
+  },
+  {
+    "name": "Kaybolmak veya yolunu bulamama",
+    "nameEN": "Being lost or unable to find the way",
+    "interpretation": "Sis içinde veya labirentte yolunu kaybetmek, rüya çalışmasının sansür amacıyla başvurduğu en güçlü görsel çarpıtmadır. Ego, bastırılmış arzularla yüzleşmekten kaçınmak için kendi bilincini karartır. Bu rüya, uyanık yaşamda kimlik krizi yaşayan, hayat yönünü kaybetmiş ve varoluşsal bir belirsizlik içinde olan kişilerde sıkça belirir.",
+    "keyConcepts": ["psişik sansür", "direnç mekanizması", "kimlik krizi"],
+    "relatedSymbols": ["sis", "orman", "labirent", "yol"]
+  },
+  {
+    "name": "Ev keşfetmek veya bilinmeyen odalar bulmak",
+    "nameEN": "Discovering new rooms in a house",
+    "interpretation": "Tanıdık bir evde bilinmeyen odalar keşfetmek, rüya sahibinin kendi psişesinde henüz keşfedilmemiş yönlerini ve bastırılmış anıları simgeler. Her oda, egonun uyanık yaşamda yüzleşmekten korktuğu farklı bir benlik katmanını temsil eder. Kilitli odalar cinsel fantezileri saklarken, bodrum katı bastırılmış travmaların mahzenidir. Bu rüya, psişik bir keşif yolculuğuna işaret eder.",
+    "keyConcepts": ["psişik keşif", "bastırılmış anılar", "benlik katmanları"],
+    "relatedSymbols": ["ev", "oda", "kapı", "anahtar", "bodrum"]
+  },
+  {
+    "name": "Fırtınada kalmak",
+    "nameEN": "Being caught in a storm",
+    "interpretation": "Fırtınada kalmak, id, ego ve süperego arasındaki yıkıcı psişik çatışmaların en üst seviyede dışavurumudur. Egonun artık bastırma mekanizmasını sürdüremediği nevrotik kriz anlarını simgeler. Gök gürültüsü süperegonun cezalandırıcı sesi, fırtına bulutları ise bastırılmış yasak arzulardır. Sığınak aramak, çocuksu bir regresyon ihtiyacını gösterir.",
+    "keyConcepts": ["nevrotik kriz", "süperego cezalandırması", "regresyon ihtiyacı"],
+    "relatedSymbols": ["fırtına", "yağmur", "rüzgar", "şimşek"]
+  },
+  {
+    "name": "Yılana rastlamak veya yılan sokması",
+    "nameEN": "Encountering or being bitten by a snake",
+    "interpretation": "Yılan, psikanaliz ekolünün en güçlü ve evrensel fallik cinsel sembolüdür. Yılandan korkmak, bastırılan ve ahlaka aykırı bulunan cinsel dürtülerin egoya yönelttiği tehdidi simgeler. Yılanın sokması, yasak bir cinsel uyarılmayı veya süperegocu bir cezalandırılmayı temsil eder. Bu rüya, bastırılmış cinsellikle ilişkili derin kastrasyon kaygısını yansıtır.",
+    "keyConcepts": ["fallik sembolizm", "kastrasyon kaygısı", "cinsel dürtü tehdidi"],
+    "relatedSymbols": ["yılan", "orman", "toprak", "bıçak"]
+  },
+  {
+    "name": "Hapsolmak veya kaçamamak",
+    "nameEN": "Being trapped or unable to escape",
+    "interpretation": "Hapishane, asansör veya dar bir mekanda sıkışıp kalmak, süperegonun egoya uyguladığı katı ahlaki baskıyı ve dürtülerin tamamen kelepçelenmesini simgeler. Rüya sahibi, kendi vicdanı tarafından cezalandırılma arzusunun somut mekansal temsiliyle karşılaşır. Kaçma girişiminin başarısızlığı, nevrotik sıkışmışlığı ve gelişimsel ketlenmeyi yansıtır.",
+    "keyConcepts": ["süperego baskısı", "nevrotik sıkışmışlık", "gelişimsel ketlenme"],
+    "relatedSymbols": ["hapishane", "asansör", "zincir", "kilit"]
+  },
+  {
+    "name": "Arabanın kontrolünü kaybetmek",
+    "nameEN": "Losing control of a car",
+    "interpretation": "Araba sürerken frenlerin tutmaması veya kontrolün kaybedilmesi, egonun uyanık yaşamdaki dürtüsel uyarılma karşısında denetim mekanizmalarını yitirme korkusunu simgeler. Araba, libidinal enerji yönetiminin mekansal temsilidir. Kontrolsüz hız, bastırılmış cinsel veya saldırgan dürtülerin tehdit edici düzeye ulaştığını gösterirken, kaza korkusu nevrotik çöküş endişesini yansıtır.",
+    "keyConcepts": ["ego kontrol kaybı", "dürtüsel taşkınlık", "nevrotik çöküş endişesi"],
+    "relatedSymbols": ["araba", "yol", "fren", "kaza"]
+  },
+  {
+    "name": "Merdiven çıkmak veya inmek",
+    "nameEN": "Climbing or descending stairs",
+    "interpretation": "Merdiven çıkıp inmek, psikanalizin en klasik cinsel birleşme sembolüdür. Ritmik adımlar ve nefes nefese kalma hissi, cinsel uyarılmanın fiziksel doğasını kopyalar. Merdivenden düşmek ahlaki bir düşüşü simgelerken, merdivenlerin aniden bitmesi kastrasyon kaygısıyla ilişkili engellenmeyi yansıtır. Yukarı çıkmak uyarılmanın tırmanışını, inmek ise sönümlenmesini gösterir.",
+    "keyConcepts": ["coitus sembolizmi", "ritmik uyarılma", "cinsel engellenme"],
+    "relatedSymbols": ["merdiven", "koridor", "ev", "asansör"]
+  },
+  {
+    "name": "Bir yerin yanması",
+    "nameEN": "A place on fire",
+    "interpretation": "Yangın, uyanık yaşamda süperego tarafından sürekli denetlenen cinsel ve tahrip edici enerjinin kontrolsüz biçimde serbest kalmasını simgeler. Bastırılmış öfke veya tutkunun yıkıcı boyutlara ulaşmasından duyulan kaygıyı yansıtır. Alevlerin yayılması, savunma mekanizmalarının çöküşünü ve id dürtülerinin egoyu istila etmesini temsil eder.",
+    "keyConcepts": ["kontrolsüz dürtü deşarjı", "bastırılmış öfke", "savunma çöküşü"],
+    "relatedSymbols": ["ateş", "alev", "duman", "ev"]
+  },
+  {
+    "name": "Boğucu anne/örümcek ağı",
+    "nameEN": "Suffocating mother / Spider web",
+    "interpretation": "Örümcek ağına yakalanmak veya boğucu bir figür tarafından sıkıştırılmak, yutucu anne arketipini temsil eder. Bu anne figürü, çocuğun bireyselleşmesini engelleyen ve suçluluk duygularıyla kendisine bağlayan boğucu bir otoritedir. Rüya sahibi, çocuksu sadakat ağları ve ebeveyn fiksasyonları içinde nevrotik bir sıkışmışlık yaşamaktadır.",
+    "keyConcepts": ["yutucu anne arketipi", "bireyleşme engeli", "ebeveyn fiksasyonu"],
+    "relatedSymbols": ["örümcek", "ağ", "anne", "bodrum"]
+  },
+  {
+    "name": "Deprem veya zemin çökmesi",
+    "nameEN": "Earthquake or ground collapse",
+    "interpretation": "Deprem, egonun emniyet ve bütünlük hissinin kökten sarsılmasını simgeler. Uyanık yaşamda üzerine kurulan tüm ahlaki ve rasyonel yapıların altındaki id topraklarının sarsılmasıdır. Rüya sahibinin hayatındaki temel bir inancın veya güven kaynağının yıkılışını temsil eder. Bu sarsıntı, egonun parçalanma ve kimlik kaybı korkusuyla doğrudan ilişkilidir.",
+    "keyConcepts": ["ego bütünlük kaybı", "kimlik sarsıntısı", "temel güven çöküşü"],
+    "relatedSymbols": ["deprem", "yıkık bina", "toprak", "toz"]
+  },
+  {
+    "name": "Köprüden geçmek veya köprünün yıkılması",
+    "nameEN": "Crossing a bridge or bridge collapse",
+    "interpretation": "Köprü, rüya sahibinin hayatında vermesi gereken kritik kararların ve dönüşüm süreçlerinin mekansal temsilidir. Köprüden geçmek, eski bir kimliği geride bırakarak yeni bir kimliğe adım atma mücadelesini simgeler. Köprünün yıkılması, nevrotik bir engellenmeyi ve geçmişle gelecek arasındaki bağların kopması kaygısını gösterir. Bu rüya, yaşam ile ölüm arasındaki eşikte duran egoyu yansıtır.",
+    "keyConcepts": ["dönüşüm eşiği", "kimlik geçişi", "nevrotik engellenme"],
+    "relatedSymbols": ["köprü", "nehir", "uçurum", "yol"]
+  },
+  {
+    "name": "Aynada yabancı bir yüz görmek",
+    "nameEN": "Seeing a strange face in the mirror",
+    "interpretation": "Aynadaki görüntünün bozuk veya yabancı olması, egonun uyanık yaşamda yaşadığı kimlik bölünmelerini ve narsistik yabancılaşmayı simgeler. Ayna, narsistik aşamayı temsil eder ve kırılması büyük bir narsistik yaralanmayı gösterir. Bu rüya, rüya sahibinin kendi gerçek benliğiyle yüzleşme konusundaki derin çekincelerini ve ego idealindeki kırılmayı yansıtır.",
+    "keyConcepts": ["narsistik yabancılaşma", "ego bölünmesi", "kimlik krizi"],
+    "relatedSymbols": ["ayna", "yüz", "gölge", "yabancı"]
+  },
+  {
+    "name": "Sel veya su baskını",
+    "nameEN": "Flood or water overflow",
+    "interpretation": "Sel, savunma mekanizmalarının tamamen çöktüğü ve psişik dengenin tehdit altında olduğu anlarda belirir. Bilinçdışının barajları yıkılmış ve bastırılan tüm cinsel ya da saldırgan dürtüler egoyu işgal etmiştir. Kişi bu taşkınlık karşısında çaresizce sürüklendiğini hisseder. Bu rüya, ağır anksiyete krizlerini ve duygusal taşkınlık karşısındaki çaresizliği yansıtır.",
+    "keyConcepts": ["savunma çöküşü", "dürtü işgali", "akut anksiyete"],
+    "relatedSymbols": ["sel", "su", "çamur", "yıkık bina"]
+  },
+  {
+    "name": "Çocukluk evine dönmek",
+    "nameEN": "Returning to childhood home",
+    "interpretation": "Eski eve dönmek, rüya sahibinin çocukluğunda kurulan ilk psişik yapının ve ebeveyn ilişkilerinin korunduğu müzeye yapılan regresif bir ziyarettir. Bu evin odalarında dolaşmak, çocukluktaki o güvenli ve korunaklı döneme dönme özlemini simgeler. Evin harabe olması ebeveyn bağlarındaki yaraları, bakımlı olması ise nostaljik idealizasyonu yansıtır.",
+    "keyConcepts": ["çocuksu regresyon", "ebeveyn fiksasyonu", "nostaljik idealizasyon"],
+    "relatedSymbols": ["eski ev", "anne", "baba", "bodrum"]
+  },
+  {
+    "name": "Bıçakla veya silahla tehdit edilmek",
+    "nameEN": "Being threatened with a knife or gun",
+    "interpretation": "Bıçak ve silah, rüya dilinde fallik saldırganlığın ve kastrasyon tehdidinin en güçlü nesneleridir. Tehdit edilmek, katı bir otorite figürü tarafından cezalandırılma endişesini doğrudan simgeler. Silahın ateş almaması iktidarsızlık korkusunu, bıçağın keskinliği ise bastırılmış öfkenin yoğunluğunu temsil eder. Bu rüya, Oidipal çatışmada babanın cezalandırıcı gücüne maruz kalma korkusunu yansıtır.",
+    "keyConcepts": ["kastrasyon tehdidi", "Oidipal cezalandırılma", "fallik saldırganlık"],
+    "relatedSymbols": ["bıçak", "silah", "kan", "yabancı"]
+  }
+]
